@@ -1,10 +1,8 @@
 # Privacy policy
 
-
-
 Updated 23 December 2026 · IH Shamim
 
-iTabBD – New Tab & Productivity Dashboard · 8.5.1
+iTabBD – New Tab & Productivity Dashboard · 8.5.2
 
 ## Purpose and local storage
 
@@ -30,11 +28,11 @@ Submitted searches go to your default search provider. If you activate voice sea
 
 ## Reminders, backups and sharing
 
-While Chrome runs, alarms can play a local sound and permitted desktop notifications may show reminder titles. Full backup files include private content, media and recycle bins. They are not encrypted. Browser permissions and temporary caches are excluded. Restoring a full backup replaces local data and turns off Auto Sync. Screenshots and photo cards can reveal notes or links. Check them before copying, saving or sharing.
+While Chrome runs, alarms can play a local sound and permitted desktop notifications may show reminder titles. Reminder schedules and custom sounds stay out of Auto Sync. Restored reminders require you to enable desktop notifications again. Full backup files include private content, media and recycle bins. They are not encrypted. Browser permissions and temporary caches are excluded. Restoring a full backup replaces local data and turns off Auto Sync. Screenshots and photo cards can reveal notes or links. Check them before copying, saving or sharing.
 
 ## Support and this website
 
-Opening an email or chat draft can pass report text to the chosen app or service before you send it. Messenger may use the clipboard. Each provider’s own privacy rules apply. IH Shamim uses messages you send to resolve support requests and keeps them only as needed for that purpose. This page embeds its fonts and images and includes no analytics. The website host may log visits and IP addresses.
+Opening an email or chat draft can pass report text to the chosen app or service before you send it. Messenger may use the clipboard. Each provider’s own privacy rules apply. IH Shamim uses messages you send to resolve support requests and keeps them only as needed for that purpose. The iTabBD website embeds its fonts and images and includes no analytics. The website host may log visits and IP addresses.
 
 ## Your controls and contact
 
@@ -44,15 +42,11 @@ ih.shamim.personal@gmail.com
 
 iTabBD’s use and transfer of information received from Google APIs complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. Limited Use
 
-
-
 # গোপনীয়তা নীতি
-
-
 
 হালনাগাদ ২৩ ডিসেম্বর ২০২৬ · IH Shamim
 
-iTabBD – New Tab & Productivity Dashboard · 8.5.1
+iTabBD – New Tab & Productivity Dashboard · 8.5.2
 
 ## উদ্দেশ্য ও স্থানীয় সংরক্ষণ
 
@@ -78,11 +72,11 @@ Open-Meteo · GloFAS · CC BY 4.0
 
 ## রিমাইন্ডার, ব্যাকআপ ও শেয়ার
 
-Chrome চালু থাকলে রিমাইন্ডারের শব্দ বাজতে পারে এবং অনুমতি দিলে ডেস্কটপে শিরোনাম দেখা যেতে পারে। পূর্ণ ব্যাকআপে ব্যক্তিগত তথ্য, মিডিয়া ও রিসাইকেল বিনের তথ্য থাকে। ব্রাউজারের অনুমতি ও অস্থায়ী ক্যাশ এতে থাকে না। ফাইলটি এনক্রিপ্ট করা নয়। পূর্ণ ব্যাকআপ ফিরিয়ে আনলে স্থানীয় ডেটা প্রতিস্থাপিত হয় ও অটো সিঙ্ক বন্ধ হয়। স্ক্রিনশট বা ফটোকার্ডে নোট ও লিংক থাকতে পারে। কপি, সেভ বা শেয়ারের আগে দেখে নিন।
+Chrome চালু থাকলে রিমাইন্ডারের শব্দ বাজতে পারে এবং অনুমতি দিলে ডেস্কটপে শিরোনাম দেখা যেতে পারে। রিমাইন্ডারের সময়সূচি ও নিজস্ব সাউন্ড অটো সিঙ্কে যায় না। ব্যাকআপ থেকে ফেরানো রিমাইন্ডারের জন্য ডেস্কটপ নোটিফিকেশন আবার চালু করতে হয়। পূর্ণ ব্যাকআপে ব্যক্তিগত তথ্য, মিডিয়া ও রিসাইকেল বিনের তথ্য থাকে। ব্রাউজারের অনুমতি ও অস্থায়ী ক্যাশ এতে থাকে না। ফাইলটি এনক্রিপ্ট করা নয়। পূর্ণ ব্যাকআপ ফিরিয়ে আনলে স্থানীয় ডেটা প্রতিস্থাপিত হয় ও অটো সিঙ্ক বন্ধ হয়। স্ক্রিনশট বা ফটোকার্ডে নোট ও লিংক থাকতে পারে। কপি, সেভ বা শেয়ারের আগে দেখে নিন।
 
 ## সহায়তা ও এই ওয়েবসাইট
 
-ইমেইল বা চ্যাটের খসড়া খুললেই পাঠানোর আগে রিপোর্টের লেখা সংশ্লিষ্ট সেবায় যেতে পারে। Messenger-এর জন্য ক্লিপবোর্ড ব্যবহার হতে পারে। সেবাদাতার নিজস্ব নীতি প্রযোজ্য। IH Shamim আপনার পাঠানো বার্তা সমস্যার সমাধানে ব্যবহার করেন এবং সেই প্রয়োজনে যতদিন লাগে ততদিন রাখেন। পেজের ফন্ট ও ছবি ফাইলেই আছে। কোনো অ্যানালিটিক্স নেই। হোস্ট ভিজিট ও আইপি ঠিকানা লগ করতে পারে।
+ইমেইল বা চ্যাটের খসড়া খুললেই পাঠানোর আগে রিপোর্টের লেখা সংশ্লিষ্ট সেবায় যেতে পারে। Messenger-এর জন্য ক্লিপবোর্ড ব্যবহার হতে পারে। সেবাদাতার নিজস্ব নীতি প্রযোজ্য। IH Shamim আপনার পাঠানো বার্তা সমস্যার সমাধানে ব্যবহার করেন এবং সেই প্রয়োজনে যতদিন লাগে ততদিন রাখেন। iTabBD ওয়েবসাইটের ফন্ট ও ছবি ফাইলেই আছে। কোনো অ্যানালিটিক্স নেই। হোস্ট ভিজিট ও আইপি ঠিকানা লগ করতে পারে।
 
 ## নিয়ন্ত্রণ ও যোগাযোগ
 
@@ -92,6 +86,5 @@ ih.shamim.personal@gmail.com
 
 Google API থেকে পাওয়া তথ্যের ব্যবহার ও হস্তান্তরে iTabBD Chrome Web Store-এর ব্যবহারকারী তথ্য নীতি ও সীমিত ব্যবহারের শর্ত মেনে চলে। Limited Use
 
-
-
 [Open-Meteo](https://open-meteo.com/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Limited Use](https://developer.chrome.com/docs/webstore/program-policies/limited-use)
+
