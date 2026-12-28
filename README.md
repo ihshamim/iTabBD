@@ -84,6 +84,7 @@ Orbit থেকে Tabnivoa হয়ে ৮.০.০ সংস্করণে প�
 | 8.5.1 | iTabBD | Weather forecasts, reminders and optional desktop notifications |
 | 8.5.2 | iTabBD | Recurring reminders, multiple alerts and live wallpaper improvements |
 | 8.5.3 | iTabBD | Group merging, duplicate review, calendar conversion and selective sync |
+| 8.5.4 | iTabBD | Comming Soon |
 
 [Read the 8.5 release notes](CHANGELOG.md) · [GitHub releases](https://github.com/ihshamim/iTabBD/releases)
 
