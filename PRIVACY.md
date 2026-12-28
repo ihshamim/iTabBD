@@ -1,90 +1,65 @@
-# Privacy policy
+# Privacy policy · 28 December 2026
 
-Updated 23 December 2026 · IH Shamim
+iTabBD 8.5.3 · IH Shamim
 
-iTabBD – New Tab & Productivity Dashboard · 8.5.2
+## Dashboard data
 
-## Purpose and local storage
-
-IH Shamim provides iTabBD to organize your Chrome New Tab page. No separate account is required. The extension stores your optional greeting name, settings, shortcuts, notes, tasks, reminders, clocks, city and uploaded media on your device using browser storage and IndexedDB. It does not sell personal data or use it for advertising.
+You choose what to enter. iTabBD uses your display name, greeting, preferences, group names, saved URLs, icons, notes, tasks, dates, reminders, timers and chosen media to show and operate your New Tab page. Data is stored in browser storage, including localStorage, IndexedDB and Chrome extension storage. A temporary session copy of eligible dashboard data can help recover an empty store on an immediate same-tab reload. Recovery is not guaranteed.
 
 ## Optional Chrome Sync
 
-Even if Auto Sync appears on, iTabBD requires approval on each computer before uploading. With permission, Chrome storage sync can send preferences, your greeting name, layout, time zones, shortcut names and URLs, small notes and tasks, and sync metadata to Google for use across synced devices. Chrome settings and quotas apply. iTabBD has no separate sync server.
+If you enable Auto Sync, selected data is sent through Google Chrome Sync. Depending on your choices, this can include preferences, shortcut titles and URLs, notes, tasks, calendar entries, reminder titles and schedules, countdowns, focus state and the selected city and coordinates. Sync has size and delivery limits. A separate iTabBD account is not required. Turning sync off stops future transfers from this profile and may leave earlier copies on other devices or in Chrome Sync.
 
-## What stays out of Auto Sync
+## Weather and network requests
 
-Uploaded media, custom icon files, wallpaper URLs, weather city, calendar events, timers and reminders are excluded. Turning Auto Sync off in Settings → Backup & sync stops iTabBD from uploading or applying changes on this device. It does not erase earlier copies or stop Chrome’s own storage replication.
+City searches send the text you enter to Open-Meteo geocoding. Forecast and flood requests use the selected city’s coordinates. Visible weather features may refresh automatically. No GPS permission is requested by the extension. Remote wallpaper providers receive requests for the resource you configure. Network services can see connection details such as IP address.
 
-## City search and forecasts
+## Search, shortcuts and voice
 
-Typing a city sends search text to Open-Meteo. Forecast and flood updates periodically send the chosen city’s coordinates, without GPS access. Providers can see your IP address. Flood estimates are not official warnings.
+Web queries go to Chrome’s default provider. A site-specific mode sends the submitted query to the selected site, such as YouTube, Wikipedia, GitHub, Google Maps or Amazon. Local suggestions and dashboard filters use saved items. Shortcut icons use Chrome’s favicon service. Opening links contacts those sites. If you start voice input, the browser or its speech provider may process microphone audio online and return text.
 
-Open-Meteo · GloFAS · CC BY 4.0
+## Reminders and sharing
 
-## Search, voice and external content
+Optional notifications can display reminder titles and times on your screen. Permissions are device-specific. Backup files, shared or copied images, QR codes and dashboard exports may contain private content. Protect them and review before sharing. A support action may copy a report or open a prefilled link that passes draft details to the selected email or messaging service. Review the report before choosing a channel.
 
-Submitted searches go to your default search provider. If you activate voice search, Chrome may send audio to its speech recognition service. Shortcut icons and linked wallpapers may involve requests to Chrome’s favicon service or external hosts, which can receive the requested address and IP information.
+## Use and disclosure
 
-## Reminders, backups and sharing
+The extension uses information to provide the dashboard features you choose. It does not sell user data, use it for targeted advertising or determine creditworthiness. It does not read your Chrome bookmark tree or browsing history. External services process requests under their own policies. Information sent to support is used to respond to your request.
 
-While Chrome runs, alarms can play a local sound and permitted desktop notifications may show reminder titles. Reminder schedules and custom sounds stay out of Auto Sync. Restored reminders require you to enable desktop notifications again. Full backup files include private content, media and recycle bins. They are not encrypted. Browser permissions and temporary caches are excluded. Restoring a full backup replaces local data and turns off Auto Sync. Screenshots and photo cards can reveal notes or links. Check them before copying, saving or sharing.
+## Retention and control
 
-## Support and this website
+You can edit or remove items, empty the Recycle Bin, change sync categories and revoke optional access. Removed items may remain in the Recycle Bin until cleared or displaced. Back up before Factory Reset and read its sync warning. Local removal does not erase downloaded files, shared copies or third-party records. For support data questions or deletion requests, contact IH Shamim below.
 
-Opening an email or chat draft can pass report text to the chosen app or service before you send it. Messenger may use the clipboard. Each provider’s own privacy rules apply. IH Shamim uses messages you send to resolve support requests and keeps them only as needed for that purpose. The iTabBD website embeds its fonts and images and includes no analytics. The website host may log visits and IP addresses.
+# গোপনীয়তা নীতি · ২৮ ডিসেম্বর ২০২৬
 
-## Your controls and contact
+iTabBD 8.5.3 · IH Shamim
 
-Dashboard data is stored locally until deleted or replaced. The recycle bin retains up to 50 recent deletions. Delete items in the dashboard, empty the recycle bin where available and remove exported files separately. Manage synced copies through Chrome’s sync controls. For privacy questions or deletion of support messages, contact IH Shamim at the address below. Policy changes will appear here with a revised date.
+## ড্যাশবোর্ডের তথ্য
 
-ih.shamim.personal@gmail.com
+নাম, শুভেচ্ছা, সেটিংস, গ্রুপ, লিংক, আইকন, নোট, কাজ, তারিখ, রিমাইন্ডার, টাইমার ও নির্বাচিত মিডিয়া ড্যাশবোর্ড চালাতে ব্যবহৃত হয়। তথ্য ব্রাউজারের স্টোরেজে থাকে। একই ট্যাবে রিলোডের সময় তথ্য ফেরাতে সাময়িক সেশন কপি ব্যবহৃত হতে পারে। তথ্য ফেরার নিশ্চয়তা নেই।
 
-iTabBD’s use and transfer of information received from Google APIs complies with the Chrome Web Store User Data Policy, including its Limited Use requirements. Limited Use
+## ঐচ্ছিক সিঙ্ক
 
-# গোপনীয়তা নীতি
+Auto Sync চালু করলে নির্বাচিত সেটিংস, লিংক, নোট, কাজ, ক্যালেন্ডার, রিমাইন্ডার, টাইমার ও বাছাই করা শহরের স্থানাঙ্ক Google Chrome Sync-এর মাধ্যমে যেতে পারে। সিঙ্ক বন্ধ করলেও আগে পাঠানো কপি অন্য ডিভাইস বা Chrome Sync-এ থাকতে পারে।
 
-হালনাগাদ ২৩ ডিসেম্বর ২০২৬ · IH Shamim
+## আবহাওয়া ও নেটওয়ার্ক
 
-iTabBD – New Tab & Productivity Dashboard · 8.5.2
+শহরের নাম খুঁজলে সেই লেখা এবং আবহাওয়া বা বন্যার পূর্বাভাসের জন্য নির্বাচিত শহরের স্থানাঙ্ক Open-Meteo-তে যায়। তথ্য স্বয়ংক্রিয়ভাবে হালনাগাদ হতে পারে। GPS অনুমতি চাওয়া হয় না। অনলাইন ওয়ালপেপারের সেবাদাতা অনুরোধ পায়। এসব সেবা আইপি ঠিকানা দেখতে পারে।
 
-## উদ্দেশ্য ও স্থানীয় সংরক্ষণ
+## সার্চ ও ভয়েস
 
-Chrome-এর নতুন ট্যাব সাজানোর জন্য IH Shamim তৈরি করেছেন iTabBD। আলাদা অ্যাকাউন্ট লাগে না। আপনার দেওয়া নাম, সেটিংস, শর্টকাট, নোট, কাজ, রিমাইন্ডার, ঘড়ি, শহর ও আপলোড করা ফাইল ব্রাউজারের স্টোরেজ ও IndexedDB-তে এই ডিভাইসে থাকে। ব্যক্তিগত তথ্য বিক্রি বা বিজ্ঞাপনে ব্যবহার করা হয় না।
+ওয়েব সার্চ Chrome-এর ডিফল্ট সেবায় যায়। নির্দিষ্ট সাইট বাছলে সেই সাইটে সার্চের লেখা যায়। স্থানীয় সাজেশন সংরক্ষিত তথ্য থেকে আসে। আইকনের জন্য Chrome-এর favicon সেবা ব্যবহৃত হয়। ভয়েস চালু করলে ব্রাউজার বা তার সেবা অনলাইনে মাইক্রোফোনের শব্দ প্রক্রিয়া করতে পারে।
 
-## ঐচ্ছিক Chrome Sync
+## রিমাইন্ডার ও শেয়ার
 
-Auto Sync চালু দেখালেও আপলোডের আগে প্রতিটি কম্পিউটারে আপনার সম্মতি লাগে। অনুমতি দিলে পছন্দের সেটিংস, সম্ভাষণের নাম, লেআউট, সময় অঞ্চল, শর্টকাটের নাম ও লিংক, ছোট নোট ও কাজ এবং সিঙ্কের সহায়ক তথ্য Google-এর মাধ্যমে অন্য ডিভাইসে যেতে পারে। Chrome-এর সেটিংস ও সীমা প্রযোজ্য। iTabBD-এর আলাদা সিঙ্ক সার্ভার নেই।
+ঐচ্ছিক নোটিফিকেশনে শিরোনাম ও সময় দেখা যেতে পারে। ব্যাকআপ, QR কোড এবং শেয়ার বা কপি করা ছবিতে ব্যক্তিগত তথ্য থাকতে পারে। সহায়তার মাধ্যম বাছলে খসড়া তথ্য কপি হতে পারে বা সংশ্লিষ্ট সেবায় যেতে পারে। আগে রিপোর্ট দেখুন।
 
-## যা অটো সিঙ্কে যায় না
+## তথ্যের ব্যবহার
 
-আপলোড করা মিডিয়া, নিজস্ব আইকন ফাইল, ওয়ালপেপারের লিংক, আবহাওয়ার শহর, ক্যালেন্ডারের ইভেন্ট, টাইমার ও রিমাইন্ডার অটো সিঙ্কে যায় না। সেটিংস → ব্যাকআপ ও সিঙ্কে অটো সিঙ্ক বন্ধ করলে এই ডিভাইসে আপলোড ও সিঙ্কের পরিবর্তন প্রয়োগ বন্ধ হয়। Chrome Sync-এর আগের কপি মুছে যায় না এবং Chrome-এর নিজস্ব সিঙ্ক প্রক্রিয়া বন্ধ হয় না।
+তথ্য নির্বাচিত সুবিধা দিতে ব্যবহৃত হয়। ব্যবহারকারীর তথ্য বিক্রি, লক্ষ্যভিত্তিক বিজ্ঞাপন বা ঋণযোগ্যতা নির্ধারণে ব্যবহার করা হয় না। এক্সটেনশন Chrome-এর বুকমার্ক বা ব্রাউজিং ইতিহাস পড়ে না। বাইরের সেবার নিজস্ব নীতি প্রযোজ্য। সহায়তায় পাঠানো তথ্য অনুরোধের জবাব দিতে ব্যবহৃত হয়।
 
-## শহর ও আবহাওয়া
+## সংরক্ষণ ও নিয়ন্ত্রণ
 
-শহর খোঁজার সময় লেখা Open-Meteo-তে যায়। আবহাওয়া ও বন্যার তথ্য হালনাগাদ করতে নির্দিষ্ট সময় পরপর নির্বাচিত শহরের স্থানাঙ্ক পাঠানো হয়। GPS ব্যবহার করা হয় না। সেবাদাতা আপনার আইপি ঠিকানা দেখতে পারে। বন্যার অনুমান সরকারি সতর্কতা নয়।
+তথ্য সম্পাদনা বা মুছতে, রিসাইকেল বিন খালি করতে, সিঙ্ক বদলাতে এবং অনুমতি প্রত্যাহার করতে পারেন। সরানো তথ্য বিনে থাকতে পারে। Factory Reset-এর আগে ব্যাকআপ নিন ও সিঙ্ক সতর্কতা পড়ুন। ডাউনলোড, শেয়ার করা কপি বা তৃতীয় পক্ষের রেকর্ড আলাদাভাবে নিয়ন্ত্রণ করতে হবে। সহায়তায় পাঠানো তথ্য মুছতে নিচের ইমেইলে লিখুন।
 
-Open-Meteo · GloFAS · CC BY 4.0
-
-## সার্চ, ভয়েস ও বাইরের কনটেন্ট
-
-সার্চ করলে প্রশ্নটি আপনার ডিফল্ট সার্চ সেবায় যায়। ভয়েস সার্চ চালু করলে Chrome শব্দ শনাক্ত করার সেবায় অডিও পাঠাতে পারে। শর্টকাট আইকন বা লিংক থেকে ওয়ালপেপার আনলে Chrome-এর ফ্যাভিকন সেবা বা সংশ্লিষ্ট হোস্ট অনুরোধের ঠিকানা ও আইপি তথ্য পেতে পারে।
-
-## রিমাইন্ডার, ব্যাকআপ ও শেয়ার
-
-Chrome চালু থাকলে রিমাইন্ডারের শব্দ বাজতে পারে এবং অনুমতি দিলে ডেস্কটপে শিরোনাম দেখা যেতে পারে। রিমাইন্ডারের সময়সূচি ও নিজস্ব সাউন্ড অটো সিঙ্কে যায় না। ব্যাকআপ থেকে ফেরানো রিমাইন্ডারের জন্য ডেস্কটপ নোটিফিকেশন আবার চালু করতে হয়। পূর্ণ ব্যাকআপে ব্যক্তিগত তথ্য, মিডিয়া ও রিসাইকেল বিনের তথ্য থাকে। ব্রাউজারের অনুমতি ও অস্থায়ী ক্যাশ এতে থাকে না। ফাইলটি এনক্রিপ্ট করা নয়। পূর্ণ ব্যাকআপ ফিরিয়ে আনলে স্থানীয় ডেটা প্রতিস্থাপিত হয় ও অটো সিঙ্ক বন্ধ হয়। স্ক্রিনশট বা ফটোকার্ডে নোট ও লিংক থাকতে পারে। কপি, সেভ বা শেয়ারের আগে দেখে নিন।
-
-## সহায়তা ও এই ওয়েবসাইট
-
-ইমেইল বা চ্যাটের খসড়া খুললেই পাঠানোর আগে রিপোর্টের লেখা সংশ্লিষ্ট সেবায় যেতে পারে। Messenger-এর জন্য ক্লিপবোর্ড ব্যবহার হতে পারে। সেবাদাতার নিজস্ব নীতি প্রযোজ্য। IH Shamim আপনার পাঠানো বার্তা সমস্যার সমাধানে ব্যবহার করেন এবং সেই প্রয়োজনে যতদিন লাগে ততদিন রাখেন। iTabBD ওয়েবসাইটের ফন্ট ও ছবি ফাইলেই আছে। কোনো অ্যানালিটিক্স নেই। হোস্ট ভিজিট ও আইপি ঠিকানা লগ করতে পারে।
-
-## নিয়ন্ত্রণ ও যোগাযোগ
-
-মুছে ফেলা বা বদলানো পর্যন্ত স্থানীয় তথ্য থাকে। রিসাইকেল বিনে সম্প্রতি মুছে ফেলা সর্বোচ্চ ৫০টি আইটেম থাকে। ড্যাশবোর্ড থেকে আইটেম মুছুন, যেখানে আছে রিসাইকেল বিন খালি করুন এবং আলাদাভাবে সেভ করা ফাইল মুছুন। Chrome-এর সিঙ্ক সেটিংসে সিঙ্ক করা কপি পরিচালনা করুন। গোপনীয়তা নিয়ে প্রশ্ন বা সাপোর্ট বার্তা মুছতে নিচের ঠিকানায় IH Shamim-কে লিখুন। নীতি বদলালে এখানে তারিখসহ জানানো হবে।
-
-ih.shamim.personal@gmail.com
-
-Google API থেকে পাওয়া তথ্যের ব্যবহার ও হস্তান্তরে iTabBD Chrome Web Store-এর ব্যবহারকারী তথ্য নীতি ও সীমিত ব্যবহারের শর্ত মেনে চলে। Limited Use
-
-[Open-Meteo](https://open-meteo.com/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Limited Use](https://developer.chrome.com/docs/webstore/program-policies/limited-use)
-
+[Open-Meteo](https://open-meteo.com/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Limited Use](https://developer.chrome.com/docs/webstore/program-policies/limited-use) · [IH Shamim](mailto:ih.shamim.personal@gmail.com)
