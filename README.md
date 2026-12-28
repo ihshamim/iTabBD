@@ -2,7 +2,7 @@
 
 Plan your day in a new Chrome tab. Group frequently used sites, check the forecast and keep reminders beside your notes. Switch between English and বাংলা.
 
-**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb)** · [Release notes](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Report a problem](https://github.com/ihshamim/iTabBD/issues/new/choose)
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb)** · [Version history](#version-history) · [Release notes](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Report a problem](https://github.com/ihshamim/iTabBD/issues/new/choose)
 
 ![Dark dashboard with the quick menu](01-Dashboard.png)
 
@@ -39,6 +39,28 @@ Screenshots use sample data, including weather.
 
 [Website](https://itabbd.blogspot.com/) · [Rate & Review](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews)
 
+## Version history
+
+iTabBD began as Orbit and continued as Tabnivoa before adopting its current name in 8.0.0. This timeline covers 23 archived versions. Some were development builds and may never have appeared in the Chrome Web Store.
+
+Orbit থেকে Tabnivoa হয়ে ৮.০.০ সংস্করণে প্রকল্পটির নাম হয় iTabBD। নিচে সংরক্ষিত ২৩টি সংস্করণের উল্লেখযোগ্য সুবিধা দেওয়া হলো।
+
+| Project | Versions | Highlights |
+| --- | --- | --- |
+| Orbit | 1.0, 2.0.0 | The first New Tab page and a customizable workspace for shortcuts, tasks and notes |
+| Tabnivoa | 3.0.0, 3.1.0, 3.2.0 | Shortcut groups, site icons, fonts and wallpapers |
+| Tabnivoa | 4.0.0, 4.1.0, 4.2.0, 4.3.0 | Dashboard customization, notes and focus timer |
+| Tabnivoa | 5.0.0 | Profiles, themes and widgets |
+| Tabnivoa | 6.0.0, 7.0.0, 7.0.1 | English and বাংলা dashboard with clocks and shortcut groups |
+| iTabBD | 8.0.0 | First version under the iTabBD name |
+| iTabBD | 8.1.0, 8.1.1, 8.2.0, 8.3.0, 8.4.0 | Countdowns, clocks, themes and notes |
+| iTabBD | 8.5.0 | English and Bangla extension descriptions |
+| iTabBD | 8.5.1 | Weather forecasts, reminders and optional desktop notifications |
+| iTabBD | 8.5.2 | Recurring reminders, multiple alerts and weather wallpaper improvements |
+| iTabBD | 8.5.3 | Merge groups, review duplicates, convert dates and choose what to sync |
+
+[Read the 8.5 release notes](CHANGELOG.md) · [GitHub releases](https://github.com/ihshamim/iTabBD/releases)
+
 ## Support
 
 Issues are public. Remove personal information and never upload backups. For private questions contact [IH Shamim](mailto:ih.shamim.personal@gmail.com).
@@ -46,5 +68,3 @@ Issues are public. Remove personal information and never upload backups. For pri
 This repository contains documentation and screenshots. Extension source and packages are maintained privately.
 
 Created by IH Shamim
-
-
