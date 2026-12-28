@@ -90,6 +90,6 @@ Orbit থেকে Tabnivoa হয়ে ৮.০.০ সংস্করণে প�
 
 ---
 
-**Created by IH Shamim · Bangladesh** · [Website](https://ihshamim.github.io/iTabBD/) · [Blogger](https://itabbd.blogspot.com/) · [Update guide](MAINTENANCE.md) · [Back to top](#itabbd)
+**Created by IH Shamim · Bangladesh** · [Website](https://ihshamim.github.io/iTabBD/) · [Blogger](https://itabbd.blogspot.com/) · [Back to top](#itabbd)
 
 This repository contains documentation and screenshots. Extension source and packages are maintained privately.
