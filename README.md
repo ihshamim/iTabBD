@@ -41,23 +41,35 @@ Screenshots use sample data, including weather.
 
 ## Version history
 
-iTabBD began as Orbit and continued as Tabnivoa before adopting its current name in 8.0.0. This timeline covers 23 archived versions. Some were development builds and may never have appeared in the Chrome Web Store.
+Orbit became Tabnivoa and then iTabBD. **8.4.0 was the first version published on the [Chrome Web Store](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb).** Earlier versions were development builds. The list tracks project builds, and the store shows the version available to install.
 
-Orbit থেকে Tabnivoa হয়ে ৮.০.০ সংস্করণে প্রকল্পটির নাম হয় iTabBD। নিচে সংরক্ষিত ২৩টি সংস্করণের উল্লেখযোগ্য সুবিধা দেওয়া হলো।
+Orbit থেকে Tabnivoa হয়ে ৮.০.০ সংস্করণে প্রকল্পটির নাম হয় iTabBD। **৮.৪.০ সংস্করণে iTabBD প্রথমবার Chrome Web Store-এ প্রকাশিত হয়।** নিচে ২৩টি সংস্করণের ইতিহাস দেওয়া হলো।
 
-| Project | Versions | Highlights |
+| Version | Project | Highlights |
 | --- | --- | --- |
-| Orbit | 1.0, 2.0.0 | The first New Tab page and a customizable workspace for shortcuts, tasks and notes |
-| Tabnivoa | 3.0.0, 3.1.0, 3.2.0 | Shortcut groups, site icons, fonts and wallpapers |
-| Tabnivoa | 4.0.0, 4.1.0, 4.2.0, 4.3.0 | Dashboard customization, notes and focus timer |
-| Tabnivoa | 5.0.0 | Profiles, themes and widgets |
-| Tabnivoa | 6.0.0, 7.0.0, 7.0.1 | English and বাংলা dashboard with clocks and shortcut groups |
-| iTabBD | 8.0.0 | First version under the iTabBD name |
-| iTabBD | 8.1.0, 8.1.1, 8.2.0, 8.3.0, 8.4.0 | Countdowns, clocks, themes and notes |
-| iTabBD | 8.5.0 | English and Bangla extension descriptions |
-| iTabBD | 8.5.1 | Weather forecasts, reminders and optional desktop notifications |
-| iTabBD | 8.5.2 | Recurring reminders, multiple alerts and weather wallpaper improvements |
-| iTabBD | 8.5.3 | Merge groups, review duplicates, convert dates and choose what to sync |
+| 1.0 | Orbit | Original New Tab page with greetings and tasks |
+| 2.0.0 | Orbit | Customizable workspace with editable shortcuts |
+| 3.0.0 | Tabnivoa | Shortcut groups and bundled fonts |
+| 3.1.0 | Tabnivoa | Automatic site icons and accent colors |
+| 3.2.0 | Tabnivoa | Appearance and typography settings |
+| 4.0.0 | Tabnivoa | Analog clock, Bangla date and background controls |
+| 4.1.0 | Tabnivoa | City or district selection and clock sizing |
+| 4.2.0 | Tabnivoa | Show or hide shortcut groups |
+| 4.3.0 | Tabnivoa | Adjust the space above cards |
+| 5.0.0 | Tabnivoa | Profiles, themes and backups |
+| 6.0.0 | Tabnivoa | Calculator history and data export |
+| 7.0.0 | Tabnivoa | Starting layouts and QR codes |
+| 7.0.1 | Tabnivoa | Maintenance update to the 7.0 dashboard |
+| 8.0.0 | iTabBD | First build under the iTabBD name, with countdown and full-screen views |
+| 8.1.0 | iTabBD | Countdown controls and support options |
+| 8.1.1 | iTabBD | Maintenance update to the 8.1 dashboard |
+| 8.2.0 | iTabBD | Bookmark search and folder selection in this historical build |
+| 8.3.0 | iTabBD | Guided setup |
+| 8.4.0 | iTabBD | **First public release on the Chrome Web Store.** Choose widgets during setup. |
+| 8.5.0 | iTabBD | English and Bangla extension descriptions |
+| 8.5.1 | iTabBD | Weather forecasts, reminders and optional desktop notifications |
+| 8.5.2 | iTabBD | Recurring reminders, multiple alerts and live wallpaper improvements |
+| 8.5.3 | iTabBD | Group merging, duplicate review, calendar conversion and selective sync |
 
 [Read the 8.5 release notes](CHANGELOG.md) · [GitHub releases](https://github.com/ihshamim/iTabBD/releases)
 
