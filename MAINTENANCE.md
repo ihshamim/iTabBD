@@ -1,19 +1,25 @@
-# iTabBD ওয়েবসাইট আপডেট
+# iTabBD • ওয়েবসাইট আপডেট
 
-[লাইভ সাইট](https://ihshamim.github.io/iTabBD/) · [সাইট সম্পাদনা](https://github.com/ihshamim/iTabBD/edit/main/index.html) · [প্রকাশের অবস্থা](https://github.com/ihshamim/iTabBD/actions) · [রিপোর্ট](https://github.com/ihshamim/iTabBD/issues)
+[লেখা সম্পাদনা](https://github.com/ihshamim/iTabBD/edit/main/index.html) · [ছবি আপলোড](https://github.com/ihshamim/iTabBD/upload/main) · [প্রকাশের অবস্থা](https://github.com/ihshamim/iTabBD/actions) · [লাইভ সাইট](https://ihshamim.github.io/iTabBD/)
 
-**ভার্সন** পরিবর্তনের জন্য index.html-এর একদম উপরে শুধু version-এর মান বদলান। উদ্ধৃতি চিহ্ন ও দুই পাশের তিনটি ড্যাশ রাখুন। GitHub Pages নিজেই বাংলা অঙ্ক, শিরোনাম ও ইমেইলের বিষয় আপডেট করবে। নতুন রিলিজের তথ্য README.md ও CHANGELOG.md-তেও লিখুন।
+## লেখা যোগ, পরিবর্তন বা বাদ দেওয়া
 
-**স্ক্রিনশট** বদলাতে [Upload files](https://github.com/ihshamim/iTabBD/upload/main) খুলে একই নামে 1280 × 800 PNG দিন। নামের বড় ও ছোট হাতের অক্ষর মিলিয়ে নিন।
+index.html খুলে উপরের অংশে কাজ করুন। দ্বিতীয় `---` থেকে নিচে পেজের নকশা আছে।
 
-| ট্যাব | ফাইল |
+| বিষয় | কোথায় পাবেন |
 |---|---|
-| Dashboard | 01-Dashboard.png |
-| Sunny | 02-Sunny.png |
-| Settings | 03-Settings.png |
-| Widgets | 04-Widgets.png |
-| Weather | 05-Weather.png |
+| ভার্সন ও যোগাযোগ | version ও links |
+| ফিচার কার্ড | features |
+| সেটআপ প্রশ্ন ও উত্তর | faq |
+| গোপনীয়তা নীতি | privacy |
 
-**লেখা** বদলাতে index.html-এ সংশ্লিষ্ট শব্দ খুঁজে lang="en" ও lang="bn" অংশ দুটোই সম্পাদনা করুন। ডিজাইন আছে site.css-এ। গোপনীয়তা নীতি বদলালে একই তথ্য [PRIVACY.md](PRIVACY.md)-তেও রাখুন।
+- **Edit** করুন উদ্ধৃতির ভেতরে। en ও bn শিরোনাম, text_en ও text_bn বিবরণ। উদ্ধৃতি ও লাইনের শুরুর ফাঁকা জায়গা রাখুন।
+- **Add** করতে একটি আইটেমের শুরুতে থাকা ড্যাশ থেকে পরের আইটেমের আগ পর্যন্ত কপি করে একই বিভাগে বসান। তারপর দুই ভাষার লেখা বদলান। ফিচারের icon হিসেবে folder, clock, widgets, merge, bell বা backup লিখুন।
+- **Remove** করতে ওই আইটেমের সব লাইন মুছুন। বিভাগের নাম রাখুন। সাজানোর ক্রম বদলাতে পুরো আইটেম সরান।
+- **Save** করতে Commit changes দিয়ে main-এ সেভ করুন। প্রকাশ শেষ হলে দুই ভাষা দেখে নিন।
 
-**প্রকাশ** করতে পরিবর্তন দেখে Commit changes দিয়ে main-এ সেভ করুন। Pages build শেষ হলে মোবাইল ও ডেস্কটপে দুই ভাষা, পাঁচটি ছবি, [Privacy](https://ihshamim.github.io/iTabBD/#privacy) ও [Support](https://ihshamim.github.io/iTabBD/#support) পরীক্ষা করুন। Blogger ও Chrome Web Store আলাদাভাবে আপডেট করতে হবে। পাবলিক রিপোতে ব্যক্তিগত তথ্য, ব্যাকআপ বা এক্সটেনশনের সোর্স আপলোড করবেন না।
+## ছবি ও ডকুমেন্টেশন
+
+1280 × 800 PNG একই নামে আপলোড করুন। 01-Dashboard.png, 02-Sunny.png, 03-Settings.png, 04-Widgets.png ও 05-Weather.png সাইট এবং README দুটোতেই ব্যবহৃত হয়। লোগো itabbd.png।
+
+নতুন রিলিজে [README](README.md) ও [পরিবর্তনের তালিকা](CHANGELOG.md) আপডেট করুন। নীতি বদলালে [PRIVACY.md](PRIVACY.md) মিলিয়ে নিন। [ব্যবহার নির্দেশিকা](GUIDE.md), Blogger ও Chrome Web Store আলাদা করে সম্পাদনা করতে হয়।
