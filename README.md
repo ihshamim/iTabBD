@@ -1,43 +1,57 @@
-# iTabBD – New Tab & Productivity Dashboard
+<p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="iTabBD-cover.png" width="100%" alt="iTabBD · Your day in a new tab. Install from the Chrome Web Store."></a></p>
 
-Plan your day in a new Chrome tab. Group frequently used sites, check the forecast and keep reminders beside your notes. Switch between English and বাংলা.
+<p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="install-chrome.png" width="195" alt="Add to Chrome"></a> &nbsp; <a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews"><img src="rate-review.png" width="175" alt="Rate &amp; Review"></a></p>
 
-**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb)** · [Version history](#version-history) · [Release notes](CHANGELOG.md) · [Privacy](PRIVACY.md) · [Report a problem](https://github.com/ihshamim/iTabBD/issues/new/choose)
+<p align="center"><a href="#get-started">Setup</a> · <a href="#dashboard-gallery">Gallery</a> · <a href="GUIDE.md">Guide &amp; FAQ</a> · <a href="PRIVACY.md"><b>Privacy</b></a> · <a href="#version-history">History</a> · <a href="#support">Support</a> · <a href="GUIDE.md#বাংলা">বাংলা</a></p>
 
-![Dark dashboard with the quick menu](01-Dashboard.png)
+# iTabBD
+
+Open your favorite sites, plan your next task and check the weather in a single Chrome tab. Choose English or বাংলা. No separate iTabBD account is required.
+
+**[8.5.3 release notes](CHANGELOG.md)** · [All GitHub releases](https://github.com/ihshamim/iTabBD/releases) · [Privacy policy / গোপনীয়তা নীতি](PRIVACY.md)
 
 ## Get started
 
-1. Install from the store and open a new tab. The store may still offer an earlier version while an update is in review.
-2. Choose a language, theme and widgets. Use the menu to reopen Settings.
-3. Search for a city to enable weather. Use Settings → Backup & sync to save a private backup before restoring or changing devices.
+1. [Add iTabBD to Chrome](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) and open a new tab. The store shows the version currently available.
+2. Pick your language and widgets. Press **Alt + S** to reopen Settings.
+3. Add a shortcut group, choose a weather city and arrange your cards. Save a backup under **Backup & sync** before switching devices.
 
-## [What's new in 8.5.3](CHANGELOG.md)
+## Explore the dashboard
 
-- **Organize shortcuts.** Move several shortcuts at once or drop one on **New group**. Under **Settings → Shortcut groups → Merge groups**, choose the destination, review duplicate links and confirm. Keep all copies or uncheck individual ones. Use **Undo** to reverse a recent merge.
-- **Search your dashboard.** Find shortcuts, notes and tasks locally. Web search uses Chrome’s default provider. Choose a site to search it directly.
-- **Plan your day.** Convert English, Bangla and Hijri dates. Adjust Hijri dates by one day either way for local moon sighting. Test notifications and snooze alerts without changing the original event time.
-- **Choose what to sync.** Review the categories in Backup & sync. Chrome Sync limits apply. Save a separate backup before restoring or resetting.
+| Organize | Plan | Personalize |
+| --- | --- | --- |
+| Move shortcuts together, merge groups and choose which duplicates to keep. | Set reminders, write notes, check tasks and start a focus session. | Choose fonts, wallpaper, a digital or analog clock and a light or dark theme. |
+| Search your saved items locally or use Chrome’s default search provider. | Convert English, Bangla and Hijri dates. Check sunrise and the hourly forecast. | Switch language or performance mode in the menu. Choose which data to sync. |
 
 ## Dashboard gallery
 
-| Sunny wallpaper | Light theme and settings |
-|---|---|
-| ![Sunny dashboard](02-Sunny.png) | ![Settings panel](03-Settings.png) |
-| **Widgets** | **Weather** |
-| ![Tasks, focus, notes and calendars](04-Widgets.png) | ![Dhaka forecast and hourly timeline](05-Weather.png) |
+[![Dark dashboard with clock, weather and shortcut groups](01-Dashboard.png)](01-Dashboard.png)
 
-Screenshots use sample data, including weather.
+| Sunny wallpaper | Light theme and settings |
+| --- | --- |
+| [![Sunny dashboard](02-Sunny.png)](02-Sunny.png) | [![Settings panel](03-Settings.png)](03-Settings.png) |
+| **Productivity widgets** | **Weather in detail** |
+| [![Tasks, notes and clocks](04-Widgets.png)](04-Widgets.png) | [![Hourly forecast](05-Weather.png)](05-Weather.png) |
+
+Select an image to see it full size. Screenshots use sample data, including weather.
 
 ## বাংলা
 
-**৮.৫.৩-এ নতুন** · একসঙ্গে একাধিক শর্টকাট সরান বা নতুন গ্রুপে রাখুন। ভিন্ন নামের গ্রুপও একত্র করা যায়। একই লিংকের সব কপি রাখতে পারেন অথবা কোনগুলো রাখবেন নিজে বেছে নিন। ভুল হলে সঙ্গে সঙ্গে Undo চাপুন।
+Chrome-এর নতুন ট্যাবে শর্টকাট, কাজ, নোট ও আবহাওয়া একসঙ্গে রাখুন। **Alt + S** চাপুন এবং ভাষা থেকে বাংলা বেছে নিন। ৮.৫.৩-এ আলাদা নামের গ্রুপ একত্র করার সময় একই লিংকের কোন কপি রাখবেন তা বেছে নিতে পারবেন।
 
-তিন ক্যালেন্ডারে তারিখ রূপান্তর করুন। স্থানীয় চাঁদ দেখা অনুযায়ী হিজরি তারিখ এক দিন এগিয়ে বা পিছিয়ে নিতে পারবেন। রিমাইন্ডার স্নুজ করলে মূল সময় বদলাবে না।
+[বাংলা সেটআপ ও সাধারণ প্রশ্ন](GUIDE.md#বাংলা) · [গোপনীয়তা নীতি](PRIVACY.md) · [মতামত দিন](mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback)
 
-নতুন ট্যাব খুলে ভাষা ও উইজেট বেছে নিন। সেটিংস থেকে থিম, ফন্ট ও লেআউট বদলাতে পারবেন। অটো সিঙ্কের জন্য প্রতিটি কম্পিউটারে আলাদা সম্মতি লাগে। পূর্ণ ব্যাকআপ ব্যক্তিগত রাখুন।
+## Privacy and backups
 
-[Website](https://itabbd.blogspot.com/) · [Rate & Review](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews)
+Your dashboard is stored locally. Optional Auto Sync sends the categories you select through Chrome Sync. Weather, web searches and external media involve network requests. Keep exported backups private.
+
+[Read the full privacy policy](PRIVACY.md) · [Backup and restore guide](GUIDE.md#backup-and-restore)
+
+## Support
+
+[Report a bug](https://github.com/ihshamim/iTabBD/issues/new/choose) · [Send feedback](mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback) · [Rate & Review](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews)
+
+Issues are public. Remove personal details from screenshots and never attach a backup. For private help, email [IH Shamim](mailto:ih.shamim.personal@gmail.com) or use [WhatsApp](https://wa.me/8801313831234), [Telegram](https://t.me/ihshamim) or [Messenger](https://m.me/ihshamim.fb).
 
 ## Version history
 
@@ -73,10 +87,8 @@ Orbit থেকে Tabnivoa হয়ে ৮.০.০ সংস্করণে প�
 
 [Read the 8.5 release notes](CHANGELOG.md) · [GitHub releases](https://github.com/ihshamim/iTabBD/releases)
 
-## Support
+---
 
-Issues are public. Remove personal information and never upload backups. For private questions contact [IH Shamim](mailto:ih.shamim.personal@gmail.com).
+**Created by IH Shamim · Bangladesh** · [Website](https://itabbd.blogspot.com/) · [Back to top](#itabbd)
 
 This repository contains documentation and screenshots. Extension source and packages are maintained privately.
-
-Created by IH Shamim
