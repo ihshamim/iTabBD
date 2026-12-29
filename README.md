@@ -1,6 +1,6 @@
 <a id="itabbd"></a>
 
-<p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="assets/brand/iTabBD-cover.png" width="100%" alt="iTabBD · Your day in a new tab. Install from the Chrome Web Store."></a></p>
+<p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="assets/brand/cover-motion.svg" width="100%" alt="iTabBD · Your day in a new tab. Install from the Chrome Web Store."></a></p>
 
 <p align="center">
 <a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/install.svg" width="176" alt="Add to Chrome"></a>
@@ -78,6 +78,11 @@ Select any preview to open the full image. Weather and personal details are exam
 [![Hourly forecast](assets/screenshots/05-Weather.png)](assets/screenshots/05-Weather.png)
 
 </details>
+
+<p align="center">
+<a href="assets/screenshots/04-Widgets.png"><img src="assets/buttons/focus-card.svg" width="310" alt="Tasks and focus screenshot"></a>
+<a href="assets/screenshots/05-Weather.png"><img src="assets/buttons/weather-card.svg" width="310" alt="Weather screenshot"></a>
+</p>
 
 **Shortcuts & search**  
 Move several links at once, find duplicates or search with Chrome’s default provider.
