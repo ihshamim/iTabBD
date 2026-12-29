@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56" width="210" height="56">
-<defs><linearGradient id="bg"><stop stop-color="#282143"/><stop offset="1" stop-color="#151329"/></linearGradient><clipPath id="box"><rect x="1" y="1" width="208" height="54" rx="27"/></clipPath></defs>
-<style>@keyframes shine{0%{transform:translateX(-80px)}35%,100%{transform:translateX(230px)}}@media(prefers-reduced-motion:no-preference){.shine{animation:shine 6s ease-in-out infinite}}</style>
-<rect x="1" y="1" width="208" height="54" rx="27" fill="url(#bg)" stroke="#eee5ff" stroke-opacity=".32"/>
-<g clip-path="url(#box)"><path class="shine" d="M0 56 22 0H47L25 56Z" fill="white" opacity=".12"/></g>
-<path transform="translate(20 16)" fill="none" stroke="#eee5ff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" d="M12 2l3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/>
-<text x="119" y="34" fill="#eee5ff" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="16">Rate &amp; Review</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="56" viewBox="0 0 180 56">
+<title>Rate &amp; Review</title>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#20243f"/><stop offset="1" stop-color="#101427"/></linearGradient><clipPath id="mask"><rect x="2" y="4" width="176" height="48" rx="14"/></clipPath></defs>
+
+<rect x="2" y="4" width="176" height="48" rx="14" fill="url(#b)" stroke="#ffd48a" stroke-opacity=".5"/>
+
+<path transform="translate(14 17) scale(.9)" fill="none" stroke="#ffd48a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 2l3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/>
+<text x="46" y="33" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#f8f8ff">Rate &amp; Review</text></svg>

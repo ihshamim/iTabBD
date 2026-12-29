@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56" width="210" height="56">
-<defs><linearGradient id="bg"><stop stop-color="#d6caff"/><stop offset="1" stop-color="#a499ff"/></linearGradient><clipPath id="box"><rect x="1" y="1" width="208" height="54" rx="27"/></clipPath></defs>
-<style>@keyframes shine{0%{transform:translateX(-80px)}35%,100%{transform:translateX(230px)}}@media(prefers-reduced-motion:no-preference){.shine{animation:shine 6s ease-in-out infinite}}</style>
-<rect x="1" y="1" width="208" height="54" rx="27" fill="url(#bg)" stroke="#100d23" stroke-opacity=".32"/>
-<g clip-path="url(#box)"><path class="shine" d="M0 56 22 0H47L25 56Z" fill="white" opacity=".12"/></g>
-<path transform="translate(20 16)" fill="none" stroke="#100d23" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/>
-<text x="119" y="34" fill="#100d23" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="16">Add to Chrome</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="56" viewBox="0 0 180 56">
+<title>Add to Chrome</title>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#c2afff"/><stop offset="1" stop-color="#a99aff"/></linearGradient><clipPath id="mask"><rect x="2" y="4" width="176" height="48" rx="14"/></clipPath></defs>
+<style>@media(prefers-reduced-motion:no-preference){.glint{animation:sweep 7s ease-in-out infinite}}@keyframes sweep{0%{transform:translateX(-50px)}28%,100%{transform:translateX(200px)}}</style>
+<rect x="2" y="4" width="176" height="48" rx="14" fill="url(#b)" stroke="#c2afff" stroke-opacity=".5"/>
+<g clip-path="url(#mask)"><path class="glint" d="M-50 56l24-56h24l-24 56Z" fill="#fff" opacity=".16"/></g>
+<path transform="translate(14 17) scale(.9)" fill="none" stroke="#141328" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/>
+<text x="46" y="33" font-family="Arial, sans-serif" font-weight="bold" font-size="14" fill="#141328">Add to Chrome</text></svg>
