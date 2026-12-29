@@ -3,14 +3,14 @@
 <p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="assets/brand/iTabBD-cover.png" width="100%" alt="iTabBD · Your day in a new tab. Install from the Chrome Web Store."></a></p>
 
 <p align="center">
-<a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/install.svg" width="158" alt="Add to Chrome"></a>
-<a href="https://ihshamim.github.io/iTabBD/"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/website.svg" width="158" alt="Official Website"></a>
-<a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/review.svg" width="158" alt="Rate &amp; Review"></a>
-<a href="https://github.com/ihshamim/iTabBD/releases"><img src="assets/buttons/releases.svg" width="158" alt="Releases"></a><br>
-<a href="PRIVACY.md"><img src="assets/buttons/privacy.svg" width="158" alt="Privacy Policy"></a>
-<a href="docs/GUIDE.md"><img src="assets/buttons/guide.svg" width="158" alt="Documentation"></a>
-<a href="https://github.com/ihshamim/iTabBD/issues/new/choose"><img src="assets/buttons/bug.svg" width="158" alt="Report Bug"></a>
-<a href="mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback"><img src="assets/buttons/feedback.svg" width="158" alt="Feedback"></a>
+<a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/install.svg" width="176" alt="Add to Chrome"></a>
+<a href="https://ihshamim.github.io/iTabBD/"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/website.svg" width="176" alt="Official Website"></a>
+<a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/review.svg" width="176" alt="Rate &amp; Review"></a><br>
+<a href="https://github.com/ihshamim/iTabBD/releases"><img src="assets/buttons/releases.svg" width="134" alt="Releases"></a>
+<a href="PRIVACY.md"><img src="assets/buttons/privacy.svg" width="134" alt="Privacy Policy"></a>
+<a href="docs/GUIDE.md"><img src="assets/buttons/guide.svg" width="134" alt="Documentation"></a>
+<a href="https://github.com/ihshamim/iTabBD/issues/new/choose"><img src="assets/buttons/bug.svg" width="134" alt="Report Bug"></a>
+<a href="mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback"><img src="assets/buttons/feedback.svg" width="134" alt="Feedback"></a>
 </p>
 
 <p align="center"><a href="#get-started">Quick start</a> · <a href="#dashboard-gallery">Gallery</a> · <a href="docs/GUIDE.md#বাংলা">বাংলা গাইড</a> · <a href="docs/GUIDE.md#faq">FAQ</a> · <a href="#version-history">Version history</a> · <a href="#support">Support</a></p>
@@ -180,4 +180,3 @@ Orbit থেকে Tabnivoa হয়ে ৮.০.০ সংস্করণে প�
 **Created by [IH Shamim](https://ihshamim.blogspot.com/) · Bangladesh** · [Website](https://ihshamim.github.io/iTabBD/) · [Blogger](https://itabbd.blogspot.com/) · [Back to top](#itabbd)
 
 This repository contains documentation and screenshots. Extension source and packages are maintained privately.
-
