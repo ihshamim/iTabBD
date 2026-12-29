@@ -1,8 +1,8 @@
-<p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="iTabBD-cover.png" width="100%" alt="iTabBD · Your day in a new tab. Install from the Chrome Web Store."></a></p>
+<p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="assets/brand/iTabBD-cover.png" width="100%" alt="iTabBD · Your day in a new tab. Install from the Chrome Web Store."></a></p>
 
-<p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="install-chrome.png" width="195" alt="Add to Chrome"></a> &nbsp; <a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews"><img src="rate-review.png" width="175" alt="Rate &amp; Review"></a></p>
+<p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="assets/buttons/install-chrome.png" width="195" alt="Add to Chrome"></a> &nbsp; <a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews"><img src="assets/buttons/rate-review.png" width="175" alt="Rate &amp; Review"></a></p>
 
-<p align="center"><a href="#get-started">Setup</a> · <a href="#dashboard-gallery">Gallery</a> · <a href="GUIDE.md">Guide &amp; FAQ</a> · <a href="PRIVACY.md"><b>Privacy</b></a> · <a href="#version-history">History</a> · <a href="#support">Support</a> · <a href="GUIDE.md#বাংলা">বাংলা</a></p>
+<p align="center"><a href="#get-started">Setup</a> · <a href="#dashboard-gallery">Gallery</a> · <a href="docs/GUIDE.md">Guide &amp; FAQ</a> · <a href="PRIVACY.md"><b>Privacy</b></a> · <a href="#version-history">History</a> · <a href="#support">Support</a> · <a href="docs/GUIDE.md#বাংলা">বাংলা</a></p>
 
 # iTabBD
 
@@ -25,13 +25,13 @@ Open your favorite sites, plan your next task and check the weather in a single 
 
 ## Dashboard gallery
 
-[![Dark dashboard with clock, weather and shortcut groups](01-Dashboard.png)](01-Dashboard.png)
+[![Dark dashboard with clock, weather and shortcut groups](assets/screenshots/01-Dashboard.png)](assets/screenshots/01-Dashboard.png)
 
 | Sunny wallpaper | Light theme and settings |
 | --- | --- |
-| [![Sunny dashboard](02-Sunny.png)](02-Sunny.png) | [![Settings panel](03-Settings.png)](03-Settings.png) |
+| [![Sunny dashboard](assets/screenshots/02-Sunny.png)](assets/screenshots/02-Sunny.png) | [![Settings panel](assets/screenshots/03-Settings.png)](assets/screenshots/03-Settings.png) |
 | **Productivity widgets** | **Weather in detail** |
-| [![Tasks, notes and clocks](04-Widgets.png)](04-Widgets.png) | [![Hourly forecast](05-Weather.png)](05-Weather.png) |
+| [![Tasks, notes and clocks](assets/screenshots/04-Widgets.png)](assets/screenshots/04-Widgets.png) | [![Hourly forecast](assets/screenshots/05-Weather.png)](assets/screenshots/05-Weather.png) |
 
 Select an image to see it full size. Screenshots use sample data, including weather.
 
@@ -39,13 +39,13 @@ Select an image to see it full size. Screenshots use sample data, including weat
 
 Chrome-এর নতুন ট্যাবে শর্টকাট, কাজ, নোট ও আবহাওয়া একসঙ্গে রাখুন। **Alt + S** চাপুন এবং ভাষা থেকে বাংলা বেছে নিন। ৮.৫.৩-এ আলাদা নামের গ্রুপ একত্র করার সময় একই লিংকের কোন কপি রাখবেন তা বেছে নিতে পারবেন।
 
-[বাংলা সেটআপ ও সাধারণ প্রশ্ন](GUIDE.md#বাংলা) · [গোপনীয়তা নীতি](PRIVACY.md) · [মতামত দিন](mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback)
+[বাংলা সেটআপ ও সাধারণ প্রশ্ন](docs/GUIDE.md#বাংলা) · [গোপনীয়তা নীতি](PRIVACY.md) · [মতামত দিন](mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback)
 
 ## Privacy and backups
 
 Your dashboard is stored locally. Optional Auto Sync sends the categories you select through Chrome Sync. Weather, web searches and external media involve network requests. Keep exported backups private.
 
-[Read the full privacy policy](PRIVACY.md) · [Backup and restore guide](GUIDE.md#backup-and-restore)
+[Read the full privacy policy](PRIVACY.md) · [Backup and restore guide](docs/GUIDE.md#backup-and-restore)
 
 ## Support
 
