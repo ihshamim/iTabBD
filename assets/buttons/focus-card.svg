@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="98" viewBox="0 0 330 98">
+<style>@keyframes pulse{50%{transform:scaleY(.56);opacity:.4}}@media(prefers-reduced-motion:no-preference){g rect{transform-origin:0 69px;animation:pulse 5s ease-in-out infinite}}</style>
+<defs><linearGradient id="bg"><stop stop-color="#14162c"/><stop offset="1" stop-color="#31274f"/></linearGradient></defs>
+<rect x="2" y="4" width="326" height="90" rx="16" fill="url(#bg)"/>
+<path transform="translate(19 24)" d="M1 6l4 4 8-8M1 18l4 4 8-8M17 6h10M17 18h10" stroke="#bcaaff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="43" font-family="Arial,sans-serif" fill="white" font-weight="bold" font-size="18">Tasks &amp; focus</text>
+<text x="20" y="70" font-family="Arial,sans-serif" fill="#bcaaff" font-size="14">View screenshot ↗</text>
+<g fill="#bcaaff" opacity=".8"><rect x="210" y="56" width="7" height="13" rx="3.5" style="animation-delay:-0.0s"/><rect x="223" y="45" width="7" height="24" rx="3.5" style="animation-delay:-0.35s"/><rect x="236" y="52" width="7" height="17" rx="3.5" style="animation-delay:-0.7s"/><rect x="249" y="37" width="7" height="32" rx="3.5" style="animation-delay:-1.0499999999999998s"/><rect x="262" y="46" width="7" height="23" rx="3.5" style="animation-delay:-1.4s"/><rect x="275" y="27" width="7" height="42" rx="3.5" style="animation-delay:-1.75s"/><rect x="288" y="35" width="7" height="34" rx="3.5" style="animation-delay:-2.0999999999999996s"/><rect x="301" y="23" width="7" height="46" rx="3.5" style="animation-delay:-2.4499999999999997s"/></g></svg>

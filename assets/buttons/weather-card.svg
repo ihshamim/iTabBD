@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="98" viewBox="0 0 330 98">
+<style>@keyframes pulse{50%{transform:scaleY(.56);opacity:.4}}@media(prefers-reduced-motion:no-preference){g rect{transform-origin:0 69px;animation:pulse 5s ease-in-out infinite}}</style>
+<defs><linearGradient id="bg"><stop stop-color="#14162c"/><stop offset="1" stop-color="#113344"/></linearGradient></defs>
+<rect x="2" y="4" width="326" height="90" rx="16" fill="url(#bg)"/>
+<path transform="translate(19 24)" d="M7 21a6 6 0 0 1 0-12 8 8 0 0 1 15 3 5 5 0 1 1 0 9Z" stroke="#7de8da" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="56" y="43" font-family="Arial,sans-serif" fill="white" font-weight="bold" font-size="18">Weather</text>
+<text x="20" y="70" font-family="Arial,sans-serif" fill="#7de8da" font-size="14">View screenshot ↗</text>
+<g fill="#7de8da" opacity=".8"><rect x="210" y="49" width="7" height="20" rx="3.5" style="animation-delay:-0.0s"/><rect x="223" y="44" width="7" height="25" rx="3.5" style="animation-delay:-0.35s"/><rect x="236" y="33" width="7" height="36" rx="3.5" style="animation-delay:-0.7s"/><rect x="249" y="26" width="7" height="43" rx="3.5" style="animation-delay:-1.0499999999999998s"/><rect x="262" y="29" width="7" height="40" rx="3.5" style="animation-delay:-1.4s"/><rect x="275" y="36" width="7" height="33" rx="3.5" style="animation-delay:-1.75s"/><rect x="288" y="44" width="7" height="25" rx="3.5" style="animation-delay:-2.0999999999999996s"/><rect x="301" y="50" width="7" height="19" rx="3.5" style="animation-delay:-2.4499999999999997s"/></g></svg>
