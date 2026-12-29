@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 56" width="210" height="56">
+<defs><linearGradient id="bg"><stop stop-color="#123d40"/><stop offset="1" stop-color="#132635"/></linearGradient><clipPath id="box"><rect x="1" y="1" width="208" height="54" rx="27"/></clipPath></defs>
+<style>@keyframes shine{0%{transform:translateX(-80px)}35%,100%{transform:translateX(230px)}}@media(prefers-reduced-motion:no-preference){.shine{animation:shine 6s ease-in-out infinite}}</style>
+<rect x="1" y="1" width="208" height="54" rx="27" fill="url(#bg)" stroke="#a5f5e8" stroke-opacity=".32"/>
+<g clip-path="url(#box)"><path class="shine" d="M0 56 22 0H47L25 56Z" fill="white" opacity=".12"/></g>
+<path transform="translate(20 16)" fill="none" stroke="#a5f5e8" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" d="M12 2a10 10 0 1 0 .01 0M2 12h20M12 2q-9 10 0 20 9-10 0-20"/>
+<text x="119" y="34" fill="#a5f5e8" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="16">Visit website</text></svg>

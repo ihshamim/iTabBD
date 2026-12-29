@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 38" width="860" height="38">
+<style>@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:no-preference){.sat{animation:spin 8s linear infinite;transform-origin:430px 19px}}</style>
+<defs><linearGradient id="g"><stop stop-color="#9483ff" stop-opacity="0"/><stop offset=".48" stop-color="#ab88ff"/><stop offset=".52" stop-color="#56cfc5"/><stop offset="1" stop-color="#56cfc5" stop-opacity="0"/></linearGradient></defs>
+<path stroke="url(#g)" stroke-width="2" d="M0 19H400M460 19H860"/><circle fill="url(#g)" cx="430" cy="19" r="10"/><g class="sat"><ellipse cx="430" cy="19" rx="16" ry="7" stroke="#9580f8" fill="none"/><circle cx="446" cy="19" r="3" fill="#49cbbb"/></g></svg>
