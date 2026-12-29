@@ -69,10 +69,72 @@ footer a,#privacy a{color:#c3b6ff;text-decoration:underline}
 #privacy p{max-width:none;font-size:16px}
 :focus-visible{outline:3px solid #9cf6df;outline-offset:4px}
 @media(max-width:940px){.hero{grid-template-columns:1fr;text-align:center;padding:55px 0 90px;gap:0}.actions{justify-content:center}.hero p{margin:14px auto 26px}.stage{width:90%;max-width:640px;margin:60px auto 0}.grid{grid-template-columns:1fr}.frame{transform:none}.row{display:block}}
-@media(max-width:600px){nav a{display:none}.pill{font-size:14px;padding:12px 15px}.actions{gap:8px}.hero{padding-top:38px}.stage{width:96%}.orbit{inset:-6% -2%}.stage{clip-path:inset(-30% -6% -42% -6%)}h2{font-size:25px}.tabs a{padding:8px 13px}.brand{font-size:20px}}
+@media(max-width:600px){.pill{font-size:14px;padding:12px 15px}.actions{gap:8px}.hero{padding-top:38px}.stage{width:96%}.orbit{inset:-6% -2%}.stage{clip-path:inset(-30% -6% -42% -6%)}h2{font-size:25px}.tabs a{padding:8px 13px}.brand{font-size:20px}}
 @media(prefers-reduced-motion:reduce){*,*:after{animation:none!important;transition:none!important;transform:none!important}}
+/* Layout and gallery */
+body{background-color:#090b18}
+header{position:relative}
+nav a,.tabs a,button,.pill{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+[hidden]{display:none!important}
+.hero{padding:clamp(54px,7vw,90px) 0 clamp(46px,6vw,78px)}
+.stage{min-width:0;clip-path:none;padding-bottom:0}
+.stage:before{content:"";position:absolute;inset:-8% 0 13%;z-index:-2;background:radial-gradient(ellipse at 25% 32%,#794cff45,transparent 56%),radial-gradient(ellipse at 74% 66%,#2abfd428,transparent 57%);filter:blur(22px);animation:drift 11s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate3d(4%,-4%,0) scale(1.08);opacity:.64}}
+.orbit{inset:-5% -2% 14%;pointer-events:none}
+.frame{position:relative;overflow:hidden}
+.frame a{display:block;touch-action:pan-y pinch-zoom}
+.frame:focus-within{outline:3px solid #94ffe4;outline-offset:4px}
+.frame img{height:auto}
+.controls{display:flex;align-items:center;justify-content:center;gap:8px;margin:22px auto 0;width:fit-content;max-width:100%;background:#0c1022e8;border-radius:40px}
+.controls button{padding:0;width:44px;height:44px;flex-shrink:0}
+.controls svg{width:17px}
+.switches{display:flex;width:auto;position:static}
+.switches button{width:clamp(25px,6vw,38px)}
+.switches [aria-pressed=true]:before{width:70%;box-shadow:0 0 12px #af97ff70}
+#caption{text-align:center;font-size:14px;color:#d1c9f6;margin-top:5px;min-height:24px}
+[lang=bn] #caption{font-size:16px}
+.card{position:relative;overflow:hidden}
+.card:before{content:"";pointer-events:none;position:absolute;inset:0;background:radial-gradient(160px circle at var(--x,50%) var(--y,0%),var(--t),transparent);opacity:0;transition:opacity .4s}
+.card:focus-within{border-color:var(--t)}
+.card a:focus-visible{outline-offset:-2px}
+.card a,.card h3{position:relative}
+.card svg,.brand img,.pill svg{transition:transform .4s cubic-bezier(.2,.8,.25,1)}
+@media(hover:hover) and (pointer:fine){
+.card:hover:before{opacity:.105}
+.card:hover svg,.pill:hover svg{transform:rotate(-9deg) scale(1.1)}
+.brand:hover img{transform:rotate(20deg)}
+}
+@media(hover:none){.frame,.card:hover,.card a:hover,button:hover,.pill:hover,.tabs a:hover{transform:none}}
+@media(min-width:941px) and (max-width:1110px){.actions{gap:8px}.pill{padding:12px 14px;font-size:14px}.card{padding:18px}}
+@media(max-width:940px){.hero{padding:46px 0}.stage{margin-top:48px}.row{display:flex}.tabs{gap:10px}.card{padding:20px}.grid{gap:14px}.frame{transform:none}}
+@media(min-width:641px) and (max-width:940px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#help{grid-column:1/-1}}
+@media(max-width:680px){
+header{display:grid;grid-template-columns:1fr auto;gap:10px;padding:14px 0 4px}
+nav{display:contents}
+nav a{grid-row:2;min-width:0;font-size:14px}
+header{grid-template-columns:repeat(3,minmax(0,1fr))}
+.brand{grid-column:span 2}#language{grid-column:3;grid-row:1;justify-self:end}
+nav a:nth-child(1){grid-column:1}nav a:nth-child(2){grid-column:2}nav a:nth-child(3){grid-column:3}
+.hero{padding:34px 0}.stage{margin-top:34px}.controls{margin-top:18px}
+.orbit{inset:-3% -1% 24%}
+h1{font-size:clamp(34px,10.5vw,52px);margin:15px 0}
+p{font-size:16px;line-height:1.65}
+[lang=bn] p{font-size:18px}
+.pill{padding:12px 14px}
+.frame{border-radius:16px;padding:4px}.frame img{border-radius:12px}
+#support{gap:10px;margin:14px 0}
+#privacy h1{font-size:25px;line-height:1.3}
+}
+@media(max-width:375px){.pill{width:100%;max-width:290px}.controls{gap:3px}.card{padding:16px}.hero{padding:28px 0}.tabs{gap:6px}}
+@media(max-width:300px){.switches button{width:24px}.controls button:not(.switches button){width:36px}.brand{font-size:17px}.brand img{width:30px;height:30px}#language{padding:4px 9px}}
+@media(prefers-reduced-motion:reduce){*::before{animation:none!important;transition:none!important}.card:before{display:none}}
+@media(forced-colors:active){em{color:CanvasText}.switches button:before{background:ButtonText}}
 </style></head><body id="it85">
-<header><a href="#it85" class="brand"><img src="assets/brand/itabbd.png" width="38" height="38" alt="">iTabBD</a><nav><a href="#features" class=""><span lang="en">Explore</span><span lang="bn">আরও জানুন</span></a><a href="#privacy" class=""><span lang="en">Privacy</span><span lang="bn">গোপনীয়তা</span></a><a href="https://github.com/ihshamim/iTabBD" class="">GitHub</a><button hidden id="language">বাংলা</button></nav></header><div style="overflow-x:clip"><main><section class="hero"><div><small><span lang="en">NEW TAB FOR CHROME</span><span lang="bn">ক্রোমের জন্য নতুন ট্যাব</span></small><h1><span lang="en">Your new tab.<br><em>Your way.</em></span><span lang="bn">নতুন ট্যাব।<br><em>নিজের মতো।</em></span></h1><p><span lang="en">Bring your shortcuts, tasks, notes and local weather together in one dashboard. Make it yours in English or Bangla.</span><span lang="bn">পছন্দের লিংক, কাজের তালিকা, নোট আর স্থানীয় আবহাওয়া দেখুন এক জায়গায়। নিজের মতো করে সাজান বাংলা বা ইংরেজিতে।</span></p><div class="actions"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb" class="pill primary"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span lang="en">Add to Chrome</span><span lang="bn">ক্রোমে যোগ করুন</span></a><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews" class="pill"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/></svg><span lang="en">Rate &amp; Review</span><span lang="bn">রেটিং ও রিভিউ</span></a></div></div><div class="stage"><div class="orbit"></div><div class="orbit two"></div><div class="frame"><a id="preview" href="assets/screenshots/01-Dashboard.png"><img src="assets/screenshots/01-Dashboard.png" alt="iTabBD dashboard" id="screen"></a></div><div class="switches"></div></div></section><section id="features"><h2><span lang="en">Explore iTabBD</span><span lang="bn">আরও জানুন</span></h2><div class="grid"><article class="card" id="guide" style="--t:#81edd9"><h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h6l2 2 2-2h6v15h-6l-2 2-2-2H4ZM12 6v15"/></svg><span lang="en">Get started</span><span lang="bn">শুরু করুন</span></h3><a href="https://github.com/ihshamim/iTabBD/blob/main/docs/GUIDE.md#first-setup" class=""><span lang="en">Setup guide</span><span lang="bn">সেটআপ গাইড</span></a><a href="https://github.com/ihshamim/iTabBD/blob/main/docs/GUIDE.md#faq" id="faq"><span lang="en">FAQ</span><span lang="bn">সাধারণ প্রশ্ন</span></a><a href="https://github.com/ihshamim/iTabBD#dashboard-gallery" class=""><span lang="en">Features &amp; gallery</span><span lang="bn">সুবিধা ও গ্যালারি</span></a></article>
+<header><a href="#it85" class="brand"><img src="assets/brand/itabbd.png" width="38" height="38" alt="">iTabBD</a><nav><a href="#features" class=""><span lang="en">Explore</span><span lang="bn">আরও জানুন</span></a><a href="#privacy" class=""><span lang="en">Privacy</span><span lang="bn">গোপনীয়তা</span></a><a href="https://github.com/ihshamim/iTabBD" class="">GitHub</a><button hidden id="language">বাংলা</button></nav></header><div style="overflow-x:clip"><main><section class="hero"><div><small><span lang="en">NEW TAB FOR CHROME</span><span lang="bn">ক্রোমের জন্য নতুন ট্যাব</span></small><h1><span lang="en">Your new tab.<br><em>Your way.</em></span><span lang="bn">নতুন ট্যাব।<br><em>নিজের মতো।</em></span></h1><p><span lang="en">Bring your shortcuts, tasks, notes and local weather together in one dashboard. Make it yours in English or Bangla.</span><span lang="bn">পছন্দের লিংক, কাজের তালিকা, নোট আর স্থানীয় আবহাওয়া দেখুন এক জায়গায়। নিজের মতো করে সাজান বাংলা বা ইংরেজিতে।</span></p><div class="actions"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb" class="pill primary"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg><span lang="en">Add to Chrome</span><span lang="bn">ক্রোমে যোগ করুন</span></a><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews" class="pill"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l3 6.5 7 1-5 5 1 7-6-3.5-6 3.5 1-7-5-5 7-1Z"/></svg><span lang="en">Rate &amp; Review</span><span lang="bn">রেটিং ও রিভিউ</span></a></div></div><div class="stage" role="region" aria-label="iTabBD"><div class="orbit"></div><div class="orbit two"></div><div class="frame"><a id="preview" href="assets/screenshots/01-Dashboard.png"><img src="assets/screenshots/01-Dashboard.png" alt="iTabBD dashboard" id="screen"></a></div><div class="controls" hidden>
+<button id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<div class="switches"></div>
+<button id="next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div><div id="caption" aria-live="polite"></div></div></section><section id="features"><h2><span lang="en">Explore iTabBD</span><span lang="bn">আরও জানুন</span></h2><div class="grid"><article class="card" id="guide" style="--t:#81edd9"><h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h6l2 2 2-2h6v15h-6l-2 2-2-2H4ZM12 6v15"/></svg><span lang="en">Get started</span><span lang="bn">শুরু করুন</span></h3><a href="https://github.com/ihshamim/iTabBD/blob/main/docs/GUIDE.md#first-setup" class=""><span lang="en">Setup guide</span><span lang="bn">সেটআপ গাইড</span></a><a href="https://github.com/ihshamim/iTabBD/blob/main/docs/GUIDE.md#faq" id="faq"><span lang="en">FAQ</span><span lang="bn">সাধারণ প্রশ্ন</span></a><a href="https://github.com/ihshamim/iTabBD#dashboard-gallery" class=""><span lang="en">Features &amp; gallery</span><span lang="bn">সুবিধা ও গ্যালারি</span></a></article>
 <article class="card" id="updates" style="--t:#c3a7ff"><h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2-6L3 8M3 3v5h5m4-1v6l4 2"/></svg><span lang="en">Updates</span><span lang="bn">আপডেট</span></h3><a href="https://github.com/ihshamim/iTabBD" class="">GitHub</a><a href="https://github.com/ihshamim/iTabBD#version-history" class=""><span lang="en">Version history</span><span lang="bn">ভার্সনের ইতিহাস</span></a><a href="https://github.com/ihshamim/iTabBD/blob/main/CHANGELOG.md" class=""><span lang="en">Release notes</span><span lang="bn">রিলিজ নোট</span></a></article>
 <article class="card" id="help" style="--t:#ffb7cb"><h3><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 3 6v6q1 6 9 10 8-4 9-10V6ZM8 12l3 3 5-6"/></svg><span lang="en">Privacy &amp; help</span><span lang="bn">গোপনীয়তা ও সহায়তা</span></h3><a href="#privacy" class=""><span lang="en">Privacy policy</span><span lang="bn">গোপনীয়তা নীতি</span></a><a href="mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback" class=""><span lang="en">Send feedback</span><span lang="bn">মতামত দিন</span></a><a href="https://github.com/ihshamim/iTabBD/issues/new/choose" class=""><span lang="en">Report a bug</span><span lang="bn">সমস্যা জানান</span></a></article>
 </div></section><section class="row" id="support"><strong><span lang="en">Contact</span><span lang="bn">যোগাযোগ</span></strong><div class="tabs"><a href="mailto:ih.shamim.personal@gmail.com" class="">Email</a><a href="https://wa.me/8801313831234" class="">WhatsApp</a><a href="https://t.me/ihshamim" class="">Telegram</a><a href="https://m.me/ihshamim.fb" class="">Messenger</a><a href="https://github.com/ihshamim/iTabBD" class="">GitHub</a></div></section><div id="itPolicy"><div id="privacy-policy"><section id="privacy">
@@ -86,25 +148,71 @@ const toggle=document.querySelector('#language'),root=document.documentElement;
 const names=['01-Dashboard','02-Sunny','03-Settings','04-Widgets','05-Weather'];
 const bn=['ড্যাশবোর্ড','দিনের থিম','সেটিংস','উইজেট','আবহাওয়া'];
 const screenEl=document.querySelector('#screen'),preview=document.querySelector('#preview');
-let active=0;
+const stage=document.querySelector('.stage'),controls=document.querySelector('.controls');
+const prev=document.querySelector('#prev'),next=document.querySelector('#next');
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let active=0,requested=0,requestId=0;
+async function show(index){
+ const id=++requestId;
+ requested=(index+names.length)%names.length;
+ const img=new Image();
+ img.src='assets/screenshots/'+names[requested]+'.png';
+ try{await img.decode()}catch{
+  if(id===requestId){requested=active;document.querySelector('#caption').textContent=root.lang==='bn'?'আবার চেষ্টা করুন':'Please try again'}
+  return;
+ }
+ if(id!==requestId)return;
+ active=requested;
+ preview.href=screenEl.src=img.src;
+ labels();
+ if(!reduced.matches)screenEl.animate([{opacity:.6,transform:'scale(1.018)'},{opacity:1,transform:'none'}],{duration:360,easing:'ease-out'});
+}
 const dots=names.map((name,i)=>{
  const b=document.createElement('button');
- b.onclick=()=>{
- active=i;
- preview.href=screenEl.src='assets/screenshots/'+name+'.png';
- labels();
- if(!matchMedia('(prefers-reduced-motion: reduce)').matches)screenEl.animate([{opacity:.65},{opacity:1}],280);
- };
+ b.onclick=()=>show(i);
  document.querySelector('.switches').append(b);
  return b;
 });
+prev.onclick=()=>show(requested-1);
+next.onclick=()=>show(requested+1);
+controls.hidden=false;
+stage.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ const direction={ArrowLeft:-1,ArrowRight:1}[e.key];
+ if(direction){e.preventDefault();show(requested+direction)}
+});
+let start=null,ignoreUntil=0;
+preview.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null},{passive:true});
+preview.addEventListener('touchend',e=>{
+ if(!start)return;
+ const end=e.changedTouches[0],dx=end.clientX-start.clientX,dy=end.clientY-start.clientY;
+ start=null;
+ if(Math.abs(dx)>45&&Math.abs(dx)>1.6*Math.abs(dy)){
+  ignoreUntil=Date.now()+450;show(requested+(dx<0?1:-1));
+ }
+},{passive:true});
+preview.addEventListener('click',e=>{if(e.detail&&Date.now()<ignoreUntil)e.preventDefault()});
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+ document.querySelectorAll('.card').forEach(card=>card.addEventListener('pointermove',e=>{
+ if(reduced.matches)return;
+ const r=card.getBoundingClientRect();
+ card.style.setProperty('--x',e.clientX-r.left+'px');
+ card.style.setProperty('--y',e.clientY-r.top+'px');
+ }));
+}
 function labels(){
  const bangla=root.lang==='bn';
+ prev.setAttribute('aria-label',bangla?'আগের ছবি':'Previous image');
+ next.setAttribute('aria-label',bangla?'পরের ছবি':'Next image');
  toggle.textContent=bangla?'English':'বাংলা';
  dots.forEach((b,i)=>{
  const title=bangla?bn[i]:names[i].slice(3);
  b.title=title;b.setAttribute('aria-label',title);b.setAttribute('aria-pressed',i===active);
- if(i===active)screenEl.alt=title;
+ if(i===active){
+ screenEl.alt=title;
+ const num=n=>n.toLocaleString(bangla?'bn-BD':'en-US');
+ document.querySelector('#caption').textContent=title+'  ·  '+num(i+1)+' / '+num(names.length);
+ }
  });
  document.querySelector('#guide a').href='https://github.com/ihshamim/iTabBD/blob/main/docs/GUIDE.md#'+(bangla?'বাংলা':'first-setup');
 }
