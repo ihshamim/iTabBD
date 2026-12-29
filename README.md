@@ -3,9 +3,9 @@
 <p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="assets/brand/iTabBD-cover.png" width="100%" alt="iTabBD · Your day in a new tab. Install from the Chrome Web Store."></a></p>
 
 <p align="center">
-<a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="assets/buttons/install.svg?v=2" width="158" alt="Add to Chrome"></a>
-<a href="https://ihshamim.github.io/iTabBD/"><img src="assets/buttons/website.svg?v=2" width="158" alt="Official Website"></a>
-<a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews"><img src="assets/buttons/review.svg?v=2" width="158" alt="Rate &amp; Review"></a>
+<a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/install.svg" width="158" alt="Add to Chrome"></a>
+<a href="https://ihshamim.github.io/iTabBD/"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/website.svg" width="158" alt="Official Website"></a>
+<a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews"><img src="https://raw.githubusercontent.com/ihshamim/iTabBD/refs/heads/main/assets/buttons/review.svg" width="158" alt="Rate &amp; Review"></a>
 <a href="https://github.com/ihshamim/iTabBD/releases"><img src="assets/buttons/releases.svg" width="158" alt="Releases"></a><br>
 <a href="PRIVACY.md"><img src="assets/buttons/privacy.svg" width="158" alt="Privacy Policy"></a>
 <a href="docs/GUIDE.md"><img src="assets/buttons/guide.svg" width="158" alt="Documentation"></a>
