@@ -13,43 +13,55 @@
 <a href="mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback"><img src="assets/buttons/feedback.svg" width="134" alt="Feedback"></a>
 </p>
 
-<p align="center"><a href="#get-started">Quick start</a> · <a href="#dashboard-gallery">Gallery</a> · <a href="docs/GUIDE.md#বাংলা">বাংলা গাইড</a> · <a href="docs/GUIDE.md#faq">FAQ</a> · <a href="#version-history">Version history</a> · <a href="#support">Support</a></p>
+<p align="center">
+  <a href="#get-started"><b>Quick start</b></a> · <a href="#বাংলা"><b>বাংলা</b></a> · <a href="#dashboard-gallery">Gallery</a> · <a href="#help-and-privacy">FAQ &amp; privacy</a> · <a href="#support">Support</a> · <a href="#version-history">Versions</a>
+</p>
 
 <img src="assets/buttons/orbit.svg" width="100%" alt="">
 
 ## Get started
 
-**iTabBD** brings your shortcuts, tasks, notes and local weather together whenever you open a new Chrome tab. Choose English or বাংলা. No separate iTabBD account is required.
+**iTabBD** puts your favorite sites, tasks, notes and local weather on Chrome’s new tab page. Use English or বাংলা without creating an iTabBD account.
 
-**01 · Install**  
-[Add iTabBD to Chrome](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) and open a new tab.
+1. **Install** [iTabBD from the Chrome Web Store](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb), then open a new tab.
+2. **Open Settings** with <kbd>Alt</kbd> + <kbd>S</kbd>. Pick your language under **Language & greeting**.
+3. **Make it yours.** Choose cards in **Widgets & layout** and [group your shortcuts](docs/GUIDE.md#shortcuts-and-search) by work, study or home.
 
-**02 · Personalize**  
-Press <kbd>Alt</kbd> + <kbd>S</kbd> to choose a language, wallpaper, clock and widgets.
-
-**03 · Organize**  
-Create a shortcut group for work or study. [Learn how to manage shortcuts](docs/GUIDE.md#shortcuts-and-search).
-
-**04 · Back up**  
-Before switching devices, export a copy under **Backup & sync**. [Backup and restore guide](docs/GUIDE.md#backup-and-restore).
-
-> [!TIP]
-> **[What’s new in 8.5.3](CHANGELOG.md)**
-> Merge groups even if their names differ. Review matching shortcuts and decide which copies to keep. You can also convert calendar dates and choose what to sync.
+[Full setup guide](docs/GUIDE.md#first-setup) · [Backup and restore](docs/GUIDE.md#backup-and-restore)
 
 ## বাংলা
 
-নতুন ট্যাবে কাজ, নোট, শর্টকাট ও আবহাওয়া একসঙ্গে দেখুন। <kbd>Alt</kbd> + <kbd>S</kbd> চেপে সেটিংস খুলুন। **Language & greeting** থেকে বাংলা বেছে নিন। কম্পিউটার বদলানোর আগে **Backup & sync** থেকে ব্যাকআপ রাখুন।
+**iTabBD** দিয়ে Chrome-এর নতুন ট্যাবে পছন্দের সাইট, কাজের তালিকা, নোট ও স্থানীয় আবহাওয়া একসঙ্গে দেখুন। আলাদা অ্যাকাউন্ট লাগবে না।
 
-[বাংলা সেটআপ ও সাধারণ প্রশ্ন](docs/GUIDE.md#বাংলা)　·　[গোপনীয়তা নীতি](PRIVACY.md)　·　[মতামত দিন](mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback)
+১. [Chrome-এ iTabBD যোগ করুন](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) এবং একটি নতুন ট্যাব খুলুন।
+
+২. <kbd>Alt</kbd> + <kbd>S</kbd> চেপে **Language & greeting** থেকে **বাংলা** বেছে নিন।
+
+৩. **Widgets & layout** থেকে প্রয়োজনীয় কার্ডগুলো রাখুন। কাজ বা পড়াশোনার লিংক আলাদা গ্রুপে সাজান।
+
+[বাংলা গাইড ও সাধারণ প্রশ্ন](docs/GUIDE.md#বাংলা) · [গোপনীয়তা নীতি](PRIVACY.md) · [সহায়তা নিন](#support)
 
 <img src="assets/buttons/orbit.svg" width="100%" alt="">
 
 ## Dashboard gallery
 
-Select any preview to open the full image. Weather and personal details are examples.
-
 [![Dark dashboard with clock, weather and shortcut groups](assets/screenshots/01-Dashboard.png)](assets/screenshots/01-Dashboard.png)
+
+### Explore the dashboard
+
+- **Shortcuts** · Move links together, merge groups and choose which duplicate copies to keep.
+- **Planning** · Write notes, set reminders or start a focus session.
+- **Time** · Choose a digital or analog clock and compare Gregorian, Bangla and Hijri dates.
+- **Weather** · Check sunrise, sunset and the hourly forecast for your city.
+
+<p align="center">
+<a href="assets/screenshots/04-Widgets.png"><img src="assets/buttons/focus-card.svg" width="310" alt="Tasks and focus screenshot"></a>
+<a href="assets/screenshots/05-Weather.png"><img src="assets/buttons/weather-card.svg" width="310" alt="Weather screenshot"></a>
+</p>
+
+### More previews
+
+Select a title to expand it, then select the image for a closer look. Screenshots use sample data.
 
 <details>
 <summary><strong>Sunny wallpaper · দিনের থিম</strong></summary>
@@ -79,23 +91,6 @@ Select any preview to open the full image. Weather and personal details are exam
 
 </details>
 
-<p align="center">
-<a href="assets/screenshots/04-Widgets.png"><img src="assets/buttons/focus-card.svg" width="310" alt="Tasks and focus screenshot"></a>
-<a href="assets/screenshots/05-Weather.png"><img src="assets/buttons/weather-card.svg" width="310" alt="Weather screenshot"></a>
-</p>
-
-**Shortcuts & search**  
-Move several links at once, find duplicates or search with Chrome’s default provider.
-
-**Tasks & focus**  
-Write a note, set a reminder or start a focus session.
-
-**Clock & calendar**  
-Switch between digital and analog clocks. Compare Gregorian, Bangla and Hijri dates.
-
-**Weather**  
-Choose a city to see sunrise, sunset and hourly forecasts.
-
 <img src="assets/buttons/orbit.svg" width="100%" alt="">
 
 ## Help and privacy
@@ -121,42 +116,51 @@ Export a backup on the original device and restore it on the new one. Keep the f
 
 </details>
 
-Your dashboard is stored locally. Optional Auto Sync sends the categories you select through Chrome Sync. Weather, web searches and external media involve network requests. Keep exported backups private.
+[More questions](docs/GUIDE.md#faq) · [বাংলায় পড়ুন](docs/GUIDE.md#বাংলা)
 
-[Read the full privacy policy](PRIVACY.md) · [Backup and restore guide](docs/GUIDE.md#backup-and-restore)
+### Your data
+
+Your dashboard is stored locally. If you enable **Auto Sync**, Chrome Sync receives the categories you select. Weather, web searches and external media use network requests.
+
+[Privacy policy](PRIVACY.md) · [Backup and restore guide](docs/GUIDE.md#backup-and-restore)
 
 ## Support
 
-**Something broke**  
-[Report a bug](https://github.com/ihshamim/iTabBD/issues/new/choose)
-
-**Have an idea**  
-[Request a feature](https://github.com/ihshamim/iTabBD/issues/new/choose)
-
-**Prefer a private conversation**  
-[Email IH Shamim](mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback)
-
+| I want to… | Where to go |
+| :--- | :--- |
+| Report a problem | [Bug report](https://github.com/ihshamim/iTabBD/issues/new/choose) |
+| Suggest an improvement | [Feature request](https://github.com/ihshamim/iTabBD/issues/new/choose) |
+| Ask privately | [Email IH Shamim](mailto:ih.shamim.personal@gmail.com?subject=iTabBD%20Feedback) |
+| Share a review | [Chrome Web Store](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb/reviews) |
 
 > [!IMPORTANT]
-> Issues are public. Remove personal details from screenshots and never attach a backup.
+> GitHub issues are public. Hide personal details in screenshots and never attach your backup.
 
-Other ways to reach IH Shamim include [WhatsApp](https://wa.me/8801313831234), [Telegram](https://t.me/ihshamim) or [Messenger](https://m.me/ihshamim.fb).
+[WhatsApp](https://wa.me/8801313831234) · [Telegram](https://t.me/ihshamim) · [Messenger](https://m.me/ihshamim.fb)
 
 <img src="assets/buttons/orbit.svg" width="100%" alt="">
 
 ## Version history
 
-Orbit became Tabnivoa and then iTabBD. **8.4.0 was the first version published on the [Chrome Web Store](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb).** Earlier versions were development builds. The list tracks project builds, and the store shows the version available to install.
+**[What’s new in 8.5.3](CHANGELOG.md)** · [GitHub releases](https://github.com/ihshamim/iTabBD/releases)
 
-Orbit থেকে Tabnivoa হয়ে ৮.০.০ সংস্করণে প্রকল্পটির নাম হয় iTabBD। **৮.৪.০ সংস্করণে iTabBD প্রথমবার Chrome Web Store-এ প্রকাশিত হয়।** নিচে নতুন থেকে পুরোনো ক্রমে ২৩টি সংস্করণের ইতিহাস দেওয়া হলো।
+**8.4.0** was the first version published on the [Chrome Web Store](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb). Earlier versions were development builds.
+
+**৮.৪.০** থেকে iTabBD Chrome Web Store-এ প্রকাশিত হচ্ছে। আগের সংস্করণগুলো দেখতে নিচের তালিকা খুলুন।
 
 | Version | Highlights |
-| --- | --- |
+| :--- | :--- |
 | **8.5.3**<br>iTabBD | Group merging, duplicate review, calendar conversion and selective sync |
 | **8.5.2**<br>iTabBD | Recurring reminders, multiple alerts and live wallpaper improvements |
 | **8.5.1**<br>iTabBD | Weather forecasts, reminders and optional desktop notifications |
 | **8.5.0**<br>iTabBD | English and Bangla extension descriptions |
 | **8.4.0**<br>iTabBD | **First public release on the Chrome Web Store.** Choose widgets during setup. |
+
+<details>
+<summary><strong>Earlier builds · আগের সংস্করণগুলো (8.3.0 – 1.0)</strong></summary>
+
+| Version | Highlights |
+| :--- | :--- |
 | **8.3.0**<br>iTabBD | Guided setup |
 | **8.2.0**<br>iTabBD | Bookmark search and folder selection in this historical build |
 | **8.1.1**<br>iTabBD | Maintenance update to the 8.1 dashboard |
@@ -176,12 +180,15 @@ Orbit থেকে Tabnivoa হয়ে ৮.০.০ সংস্করণে প�
 | **2.0.0**<br>Orbit | Customizable workspace with editable shortcuts |
 | **1.0**<br>Orbit | Original New Tab page with greetings and tasks |
 
-> **Planned** · 8.5.4
+</details>
 
-[Read the 8.5 release notes](CHANGELOG.md) · [GitHub releases](https://github.com/ihshamim/iTabBD/releases)
+> **Planned** · 8.5.4
 
 ---
 
-**Created by [IH Shamim](https://ihshamim.blogspot.com/) · Bangladesh** · [Website](https://ihshamim.github.io/iTabBD/) · [Blogger](https://itabbd.blogspot.com/) · [Back to top](#itabbd)
+<p align="center">
+  <b>Created by <a href="https://ihshamim.blogspot.com/">IH Shamim</a> · Bangladesh</b><br>
+  <a href="https://ihshamim.github.io/iTabBD/">Website</a> · <a href="https://itabbd.blogspot.com/">Blogger</a> · <a href="#itabbd">Back to top ↑</a>
+</p>
 
-This repository contains documentation and screenshots. Extension source and packages are maintained privately.
+This public repository contains documentation and screenshots. The extension source and build archives are private.
