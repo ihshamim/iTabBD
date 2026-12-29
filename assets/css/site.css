@@ -1,0 +1,330 @@
+body{margin:0;background:#0b0c19}
+
+
+/* Copyright (c) 2015 Indian Type Foundry (info@indiantypefoundry.com) HindSiliguri-Regular.ttf: Copyright (c) 2015 Indian Type Foundry (info@indiantypefoundry.com) HindSiliguri-Medium.ttf: Copyright (c) 2015 Indian Type Foundry (info@indiantypefoundry.com) HindSiliguri-SemiBold.ttf: Copyright (c) 2015 Indian Type Foundry (info@indiantypefoundry.com) HindSiliguri-Bold.ttf: Copyright (c) 2015 Indian Type Foundry (info@indiantypefoundry.com)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */@font-face{font-family:ITHind;src:url(../fonts/font1.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:ITHind;src:url(../fonts/font2.woff2) format("woff2");font-weight:700;font-display:swap}
+
+#it85{--dim:#c0c2db;--ink:#f6f5ff;--mint:#87edda;--line:#ffffff20;font:16px/1.65 system-ui,Arial,sans-serif;background:radial-gradient(ellipse 70% 680px at 70% 180px,#39266899,transparent),#0b0c19;color:var(--ink);text-align:left;isolation:isolate;overflow-wrap:anywhere;container-type:inline-size;color-scheme:dark}
+
+#it85 *{box-sizing:border-box}
+
+#it85 [lang=bn]{font-family:ITHind,sans-serif}
+
+#it85 #itbn:not(:checked) ~ .wrap [lang=bn],#it85 #itbn:checked ~ .wrap [lang=en]{display:none}
+
+#it85 input{position:absolute;opacity:0;width:1px;height:1px}
+
+#it85 .wrap{width:min(1120px,91%);margin:auto;padding:0 0 30px}
+
+#it85 :is(a,label){cursor:pointer;color:inherit;text-decoration:none}
+
+#it85 a:hover{color:var(--mint)}
+
+#it85 .top,#it85 .brand,#it85 .nav,#it85 .row,#it85 .foot{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+
+#it85 .top,#it85 .foot{justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}
+
+#it85 .brand{gap:9px;font:bold 23px system-ui;letter-spacing:-1px}
+
+#it85 img{display:block;max-width:100%;margin:0;padding:0;border:none;box-shadow:none}
+
+#it85 .nav,#it85 .foot{font-size:14px;color:var(--dim)}
+
+#it85 .switch,#it85 .contact a,#it85 .cta,#it85 .tabs label{display:inline-flex;align-items:center;justify-content:center;border-radius:30px;font-weight:600;font-size:14px;padding:9px 17px;background:#ffffff08;border:1px solid var(--line)}
+
+#it85 .switch{min-width:88px}
+
+#it85 .cta{background:#d2c1ff;color:#1c1136;padding:14px 22px;font-size:16px;gap:16px}
+
+#it85 .cta:hover{background:#e6deff;color:#150d2c}
+
+#it85 .hero{display:grid;grid-template-columns: .83fr 1.17fr;align-items:center;gap:5%;padding:84px 0 72px}
+
+#it85 h1,#it85 h2,#it85 h3,#it85 p{color:inherit;margin:0;font-family:inherit;text-transform:none}
+
+#it85 h1{font-size:clamp(44px,5.7cqw,74px);line-height:1.07;letter-spacing:-.062em;margin:20px 0}
+
+#it85 :is(h1,h2) [lang=bn]{letter-spacing:0;line-height:1.23}
+
+#it85 h1 em{color:#c1adff;font-style:normal}
+
+#it85 p{color:var(--dim);margin:10px 0 20px}
+
+#it85 .eyebrow{font-size:13px;font-weight:700;color:var(--mint)}
+
+#it85 .eyebrow:before{content:"";display:inline-block;background:var(--mint);width:7px;height:7px;border-radius:50%;margin-right:9px}
+
+#it85 .screen{background:#ffffff0f;border:1px solid #ffffff29;border-radius:22px;padding:8px;box-shadow:0 28px 70px #0005}
+
+#it85 .screen img{border-radius:15px;width:100%;height:auto}
+
+#it85 .tabs{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-top:16px}
+
+#it85 .tabs label{font-size:13px;padding:6px 12px;color:var(--dim)}
+
+#it85 .shot{display:none}
+
+#it85 .block{padding:44px 0;border-top:1px solid var(--line);scroll-margin-top:15px}
+
+#it85 h2{font-size:clamp(27px,3.2cqw,40px);letter-spacing:-.035em;line-height:1.2;margin-bottom:24px}
+
+#it85 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+
+#it85 .box{padding:24px;background:linear-gradient(155deg,#23243e,#131425);border:1px solid var(--line);border-radius:20px}
+
+#it85 .box svg{color:#bcabff;width:28px;height:28px;margin-bottom:13px}
+
+#it85 .box:nth-child(2) svg{color:var(--mint)}
+
+#it85 .box:nth-child(3) svg{color:#ffc491}
+
+#it85 h3{font-size:20px;line-height:1.35}
+
+#it85 .box p{margin-bottom:0;font-size:15px}
+
+#it85 .split{display:grid;grid-template-columns:1fr 1.5fr;gap:5%}
+
+#it85 details{border-bottom:1px solid var(--line);padding:14px 0}
+
+#it85 summary{cursor:pointer;font-weight:600}
+
+#it85 .contact{display:flex;flex-wrap:wrap;gap:8px}
+
+#it85 .legal{max-width:820px;margin:auto;padding:54px 0}
+
+#it85 .legal h1{font-size:clamp(38px,6cqw,58px)}
+
+#it85 .legal h3{margin-top:26px}
+
+#it85 .legal a,#it85 .policy a{color:var(--mint);text-decoration:underline;text-underline-offset:3px}
+
+#it85 .policy{max-width:820px;margin:auto}
+#it85 .policyHead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+#it85 .policyHead h2{margin:0}
+#it85 .policy h3{padding-top:16px;border-top:1px solid var(--line)}
+#it85 .policy [lang=bn]{line-height:1.8}
+
+#it85 .policy h3{margin-top:24px}
+
+#it85 .foot{border-top:1px solid var(--line);border-bottom:0}
+
+#it85:has(#itbn:focus-visible) .switch{outline:2px solid white}
+
+@container(max-width:850px){#it85 .hero,#it85 .split,#it85 .grid{grid-template-columns:1fr;gap:24px}
+#it85 .hero{padding:42px 0}
+#it85 .nav{order:3;flex-basis:100%;justify-content:space-between;gap:7px}
+#it85 .box{padding:18px}
+#it85 .block{padding:30px 0}
+#it85 .nav a{font-size:13px}
+#it85 .tabs label{padding:6px 9px}
+#it85 .row{gap:12px}
+#it85 .legal{padding:30px 0}
+}
+
+@media print{#it85{background:white;--ink:black;--dim:#333;--mint:#15445b}
+#it85 .switch{display:none}
+}
+
+#it85:has(#its0:checked) .shot0{display:block}
+#it85:has(#its0:checked) label[for=its0]{background:#d2c1ff;color:#231b42}
+#it85:has(#its0:focus-visible) label[for=its0]{outline:2px solid white}
+#it85:has(#its1:checked) .shot1{display:block}
+#it85:has(#its1:checked) label[for=its1]{background:#d2c1ff;color:#231b42}
+#it85:has(#its1:focus-visible) label[for=its1]{outline:2px solid white}
+#it85:has(#its2:checked) .shot2{display:block}
+#it85:has(#its2:checked) label[for=its2]{background:#d2c1ff;color:#231b42}
+#it85:has(#its2:focus-visible) label[for=its2]{outline:2px solid white}
+#it85:has(#its3:checked) .shot3{display:block}
+#it85:has(#its3:checked) label[for=its3]{background:#d2c1ff;color:#231b42}
+#it85:has(#its3:focus-visible) label[for=its3]{outline:2px solid white}
+
+#it85 .rate850{display:inline-flex;align-items:center;gap:8px;border:1px solid #c1adff70;padding:11px 17px;border-radius:32px;font-size:15px;font-weight:600;color:#e5dbff;background:#c1adff0a}
+
+#it85 .rate850:hover{background:#c1adff26;color:white}
+
+#it85 .rate850 svg{width:17px;height:17px;color:#ffc491}
+
+#it85 .help850{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-bottom:21px}
+
+#it85 .help850 p{margin:0;max-width:520px}
+
+#it85 .contact .report850{background:#c1adff17}
+
+#it85 .under850{margin-top:19px;font-size:14px;color:var(--dim)}
+
+#it85 .under850 a{color:var(--mint)}
+
+#it85 .contact a:hover{border-color:#c1adff}
+
+#it85 a:focus-visible{outline:2px solid var(--mint);outline-offset:4px}
+
+@container(max-width:450px){#it85 .hero .row{gap:10px 14px}
+#it85 .hero .cta,#it85 .rate850{padding:11px 14px;font-size:14px}
+#it85 .contact a{padding:9px 13px}
+}
+
+
+#it85{background:radial-gradient(ellipse 53% 500px at 77% 340px,#362865,transparent),radial-gradient(ellipse 45% 530px at 0 0,#15303788,transparent),#0b0c19}
+
+#it85 .wrap{width:min(1220px,92%)}
+
+#it85 .hero{grid-template-columns: minmax(0, .78fr) minmax(0,1.22fr);gap:4%;padding:70px 0}
+
+#it85 .hero p{max-width:43ch;font-size:17px;margin-bottom:28px}
+
+#it85 .row{gap:10px}
+
+#it85 .eyebrow{display:inline-block;border:1px solid #87edda40;background:#87edda0a;padding:5px 13px;border-radius:25px}
+
+#it85 .frame{background:linear-gradient(140deg,#37364e,#15152b);border:1px solid #ffffff38;box-shadow:0 26px 65px #0006;border-radius:20px;padding:7px}
+
+#it85 .bar{font:600 12px system-ui;text-align:center;color:#ddddf4;position:relative;padding:4px 0 10px}
+
+#it85 .bar:before{content:"";width:8px;height:8px;border-radius:50%;background:#ff9489;box-shadow:15px 0 #ffd27f,30px 0 #84e9ce;position:absolute;left:10px;top:8px}
+
+#it85 .frame img{width:100%;height:auto;border-radius:13px}
+
+#it85:has(#its4:checked) .shot4{display:block}
+
+#it85:has(#its4:checked) label[for=its4]{background:#d2c1ff;color:#231b42}
+
+#it85:has(#its4:focus-visible) label[for=its4]{outline:2px solid white}
+
+#it85 .tabs label:hover,#it85 .switch:hover{border-color:#c4acff}
+
+#it85 .box{background:linear-gradient(140deg,#1c1d34,#121324);padding:26px}
+
+#it85 .box svg{width:44px;height:44px;padding:10px;background:#b89eff16;border-radius:14px}
+
+#it85 .box:nth-child(4) svg{color:#ffc491}
+
+#it85 .box:nth-child(6) svg{color:var(--mint)}
+
+#it85 details{padding:18px 0}
+
+#it85 details[open] summary{color:var(--mint)}
+
+#it85 summary{list-style:none;padding-right:26px;position:relative}
+
+#it85 summary:after{content:"+";position:absolute;right:4px;color:#c1adff}
+
+#it85 details[open] summary:after{content:"−"}
+
+#it85 .policy{max-width:900px;background:#ffffff04;padding:clamp(16px,4cqw,44px);border:1px solid var(--line);border-radius:24px}
+
+#it85 .policy p{line-height:1.8}
+
+#it85 .links{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:14px}
+
+@container(max-width:900px){#it85 .hero{grid-template-columns:1fr;gap:32px;padding:40px 0}
+#it85 .hero p{max-width:60ch}
+#it85 .grid{grid-template-columns:1fr 1fr}
+}
+
+@container(max-width:580px){#it85 .grid{grid-template-columns:1fr}
+#it85 .tabs label{padding:5px 7px;font-size:12px}
+#it85 .hero .row a{font-size:13px;padding:11px 12px;gap:6px}
+#it85 .box{padding:18px}
+#it85 .nav{font-size:13px}
+}
+
+#it85 .frame input:checked + .shot{display:block}
+#it85 a.repoLink{display:inline-flex;align-items:center;gap:7px;border:1px solid #bdabff55;border-radius:24px;background:#c7adff12;padding:7px 13px;color:#e4d8ff;font-weight:600}
+#it85 a.repoLink:hover{background:#bfaaff29;color:#fff}
+#it85 .nav{flex-wrap:wrap}
+@container(max-width:530px){#it85 .nav{justify-content:center;gap:10px 16px}
+#it85 .nav .repoLink{font-size:13px;padding:5px 10px}
+}
